@@ -36,10 +36,26 @@ h2 { margin-top: 35px; }
   padding: 25px;
   border-radius: 12px;
   box-shadow: 0 3px 12px #0000000d;
+  display: flex;
+  flex-direction: column;
 }
 .card h3 { margin-top: 0; color: #294d7c; }
 .card p { color: #657187; line-height: 1.5; }
-.status { color: #8792a3; font-size: 13px; }
+.status { color: #8792a3; font-size: 13px; margin-top: auto; }
+.status.ready { color: #1a7f4b; font-weight: bold; }
+.btn {
+  display: inline-block;
+  margin: 14px 0 10px;
+  padding: 10px 16px;
+  background: #243b60;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  align-self: flex-start;
+}
+.btn:hover { background: #33558c; }
 footer {
   text-align: center;
   padding: 25px;
@@ -55,25 +71,21 @@ footer {
 </header>
 
 <main>
-  <h2>Бухгалтерские калькуляторы</h2>
-  <div class="grid">
-    <div class="card">
-      <h3>Калькулятор № 1</h3>
-      <p>Описание бухгалтерского калькулятора.</p>
-      <div class="status">Скоро появится</div>
-    </div>
-    <div class="card">
-      <h3>Калькулятор № 2</h3>
-      <p>Описание второго калькулятора.</p>
-      <div class="status">Скоро появится</div>
-    </div>
-  </div>
-
   <h2>Налоговые инструменты</h2>
   <div class="grid">
     <div class="card">
-      <h3>Налоговый инструмент № 1</h3>
-      <p>Полезный инструмент для расчётов.</p>
+      <h3>Инвестиционный вычет 2026</h3>
+      <p>Сборка инвестиционного вычета: объекты, периоды включения, восстановление права.</p>
+      <a class="btn" href="./invest-vychet-2026.html">Открыть калькулятор</a>
+      <div class="status ready">Готов к использованию</div>
+    </div>
+  </div>
+
+  <h2>Бухгалтерские калькуляторы</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Калькулятор № 2</h3>
+      <p>Описание второго калькулятора.</p>
       <div class="status">Скоро появится</div>
     </div>
   </div>
