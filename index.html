@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Мой каталог приложений</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6fa;
+  color: #263248;
+}
+header {
+  background: #243b60;
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+}
+header h1 { margin: 0 0 12px; }
+header p { margin: 0; color: #dce5f2; }
+main {
+  max-width: 1000px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+h2 { margin-top: 35px; }
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000d;
+}
+.card h3 { margin-top: 0; color: #294d7c; }
+.card p { color: #657187; line-height: 1.5; }
+.status { color: #8792a3; font-size: 13px; }
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #8792a3;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Мой каталог приложений</h1>
+  <p>Полезные онлайн-инструменты и калькуляторы</p>
+</header>
+
+<main>
+  <h2>Бухгалтерские калькуляторы</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Калькулятор № 1</h3>
+      <p>Описание бухгалтерского калькулятора.</p>
+      <div class="status">Скоро появится</div>
+    </div>
+    <div class="card">
+      <h3>Калькулятор № 2</h3>
+      <p>Описание второго калькулятора.</p>
+      <div class="status">Скоро появится</div>
+    </div>
+  </div>
+
+  <h2>Налоговые инструменты</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Налоговый инструмент № 1</h3>
+      <p>Полезный инструмент для расчётов.</p>
+      <div class="status">Скоро появится</div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  Мой каталог онлайн-приложений
+</footer>
+
+</body>
+</html>
