@@ -23,12 +23,8 @@ body{margin:0;font-family:Roboto,"Helvetica Neue","Segoe UI",Arial,sans-serif;fo
 .brand{display:flex;gap:12px;align-items:center;min-width:0}
 .brand-logo{width:42px;height:42px;border-radius:12px;background:#fff;color:var(--brand);display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:700;flex:0 0 auto;box-shadow:0 1px 4px rgba(0,0,0,.12)}
 .brand-text{min-width:0}
-.subnav{background:var(--bg);border-bottom:1px solid var(--line);margin:0 0 18px}
-.subnav-inner{display:flex;gap:4px;align-items:center;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
-.subnav-link{color:var(--muted);text-decoration:none;font-size:13px;font-weight:500;padding:8px 12px;border-radius:999px;line-height:1.2;transition:background .15s,color .15s}
-.subnav-link:hover{color:var(--accent-dark);background:#e6f7fa}
-.subnav-link.active{color:#fff;background:var(--accent)}
 .top-inner{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.top{margin-bottom:18px}
 .top-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .btn{border:1px solid #d3d6db;background:#fff;color:var(--ink);padding:8px 14px;border-radius:999px;font:inherit;font-size:13px;font-weight:500;cursor:pointer;line-height:1.2;transition:background .15s,border-color .15s,color .15s}
 .btn:hover{background:#f5f5f5;border-color:#bfc3c9}
@@ -143,24 +139,73 @@ body.drag-over::after{content:'Отпустите файл черновика (.
 .card-deadline-line,.card-restore-line{margin-top:5px;font-size:13px}
 .tbl-accrual .period-cell{background:#f2fbfd}
 .rule-2027-text{margin:0;font-size:14px;line-height:1.55;color:var(--ink)}
-.order-doc{max-width:1100px;margin:0 auto;font-size:13.5px;line-height:1.5;color:var(--ink)}
-.order-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;flex-wrap:wrap;margin-bottom:12px}
-.order-top-col{flex:1 1 300px;min-width:0}
+.order-doc{max-width:190mm;margin:0 auto;padding:20px 24px 22px;background:#fff;border:1px solid #d9dce1;border-radius:6px;box-shadow:0 1px 5px rgba(36,36,36,.08);font-family:"Times New Roman",Times,Georgia,serif;font-size:14px;line-height:1.4;color:#111}
+.order-org-field{text-align:center;margin-bottom:10px}
+.order-org-input{text-align:center;font-weight:700!important;text-transform:uppercase;letter-spacing:.02em;font-size:13.5px!important;border-color:transparent!important;background:#fafbfc!important}
+.order-kind{text-align:center;font-size:21px;font-weight:700;letter-spacing:.14em;margin:10px 0 4px;text-transform:uppercase}
+.order-date-line{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr) minmax(0,1.1fr);gap:10px;align-items:end;margin:2px 0 12px}
+.order-meta{display:flex;flex-direction:column;gap:3px;min-width:0}
+.order-meta .lbl{font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.02em;font-family:Roboto,"Segoe UI",Arial,sans-serif}
 .order-field{display:flex;flex-direction:column;gap:3px;margin-bottom:8px;min-width:0}
-.order-field .lbl{font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.02em}
-.order-doc input,.order-doc textarea{width:100%;font:inherit;font-size:13.5px;color:var(--ink);background:#fff;border:1px solid #cfd2d8;border-radius:6px;padding:5px 8px}
-.order-title-input{text-align:center;font-weight:700!important;font-size:16px!important;text-transform:uppercase}
-.order-textarea{min-height:72px;resize:vertical;line-height:1.5}
-.order-orders{min-height:110px}
+.order-field .lbl{font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.02em;font-family:Roboto,"Segoe UI",Arial,sans-serif}
+.order-doc input,.order-doc textarea{width:100%;font:inherit;font-size:14px;line-height:1.4;color:#111;background:#fff;border:1px solid #cfd2d8;border-radius:4px;padding:5px 8px;font-family:"Times New Roman",Times,Georgia,serif}
+.order-title-input{text-align:center;font-weight:700!important;font-size:16px!important}
+.order-textarea{min-height:60px;resize:vertical;line-height:1.45;text-align:justify}
+.order-orders{min-height:104px}
 .order-item{margin:0 0 4px}
-.order-doc .table-wrap{margin:10px 0}
-.tbl-order{min-width:720px}
-.order-sign{display:flex;gap:30px;flex-wrap:wrap;margin-top:18px;align-items:flex-end}
+.order-doc .table-wrap{margin:8px 0 12px;border-color:#b9bdc4;border-radius:4px}
+.tbl-order{min-width:760px;font-family:"Times New Roman",Times,Georgia,serif;font-size:12px;line-height:1.3}
+.tbl-order th,.tbl-order td{padding:5px 6px;border-bottom:1px solid #c9ccd2;border-right:1px solid #dcdfe3}
+.tbl-order th:last-child,.tbl-order td:last-child{border-right:none}
+.tbl-order thead th{background:#f0f2f5;color:#222;font-size:11px;text-align:center;vertical-align:middle}
+.tbl-order tbody td{vertical-align:middle}
+.tbl-order .cell-note{margin-top:1px}
+.tbl-order tfoot td{background:#f4f5f7;border-top:2px solid #aeb3ba}
+.order-table-caption{font-size:12.5px;font-weight:700;margin:8px 0 0}
+.order-sign{display:flex;gap:24px;flex-wrap:wrap;margin-top:22px;align-items:flex-end}
 .order-sign-col{flex:1 1 260px;min-width:0}
 .order-sign-line{display:flex;align-items:flex-end;gap:8px}
-.order-sign-line .sign-line{flex:1;border-bottom:1px solid #3a3a3a;min-height:18px}
-.order-sign-note{font-size:11px;color:var(--muted);margin-top:2px}
+.order-inline{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1 1 0}
+.order-inline .lbl{font-size:11.5px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.02em;font-family:Roboto,"Segoe UI",Arial,sans-serif}
+.order-sign-line .order-inline{flex:1 1 0;margin-bottom:0}
+.order-sign-line .sign-line{flex:1.1 1 0;border-bottom:1px solid #1a1a1a;min-height:22px;margin-bottom:3px}
+.order-sign-note{font-size:11px;color:var(--muted);margin-top:2px;font-family:Roboto,"Segoe UI",Arial,sans-serif}
+.order-executor{margin-top:14px;font-size:12.5px}
+.order-executor .order-field{margin-bottom:0}
+.order-foot{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-top:20px;font-size:12px;color:#333}
 .order-hint{font-size:12px;color:var(--muted);margin:0 0 10px}
+.limit-summary{margin:10px 0 4px}
+.limit-summary .alert{margin:6px 0}
+.limit-summary h4{margin:0 0 6px;font-size:14px;font-weight:700;color:#0b5966}
+.limit-summary .tbl-limits{min-width:900px}
+.limit-grid{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 8px}
+.limit-chip{flex:1 1 170px;border:1px solid #cfe6ea;background:#f5fbfc;border-radius:10px;padding:7px 11px;font-size:12.5px}
+.limit-chip b{display:block;font-size:15px;color:#0b5966}
+.limit-chip.bad{border-color:#f3c4c1;background:#fdf3f2}
+.limit-chip.bad b{color:var(--bad)}
+.limit-chip.warn{border-color:#f0d995;background:var(--warn-bg)}
+.limit-chip.warn b{color:var(--warn)}
+.reg-control{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink)}
+.reg-control select{width:auto;padding:5px 8px;font-size:13px}
+.shot-panel{border:2px solid #8fd6e2;border-radius:16px;background:#f6fcfe;padding:16px 18px 18px;margin:14px 0 4px}
+.shot-panel h3{margin:0;color:#0b5966}
+.shot-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:16px;align-items:start}
+.shot-left,.shot-right{min-width:0}
+.shot-drop{border:2px dashed #8fd6e2;border-radius:12px;background:#fff;min-height:220px;padding:12px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.shot-drop.over{background:#e8f8fb;border-color:var(--accent)}
+.shot-preview-wrap{width:100%;max-height:520px;overflow:auto;border:1px solid var(--line);border-radius:8px;background:#fafbfc;text-align:center}
+.shot-preview-wrap img{max-width:none;display:block;margin:0 auto;height:auto}
+.shot-status{font-size:12px;color:var(--muted);min-height:16px}
+.shot-form .grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 10px}
+.shot-form .field{gap:3px}
+.shot-form input,.shot-form select,.shot-form textarea{font-size:13px;padding:6px 8px}
+.shot-form .fhint{font-size:11px}
+.btn-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.export-status{font-size:12px;color:var(--muted);flex:1 1 220px;min-width:0;line-height:1.3}
+.shot-form .span-2{grid-column:span 2}
+.shot-zoom{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--muted)}
+.shot-zoom input[type="range"]{width:130px;padding:0}
+@media (max-width:960px){.shot-grid{grid-template-columns:1fr}.order-date-line{grid-template-columns:1fr}}
 .alert{border-radius:12px;padding:11px 14px;font-size:13px;margin:10px 0;border:1px solid var(--line);background:#f7f8fa;color:var(--ink)}
 .alert.info{background:var(--accent-soft);border-color:#b9e4eb;color:#0b5966}
 .alert.ok{background:var(--ok-bg);border-color:#d5e8bf;color:#355f0d}
@@ -234,6 +279,7 @@ body.drag-over::after{content:'Отпустите файл черновика (.
 }
 @media print{
   @page{size:A4 landscape;margin:10mm}
+  @page order{size:A4 portrait;margin:15mm 12mm 15mm 18mm}
   body{background:#fff;font-size:11px;font-family:Arial,sans-serif}
   .wrap{max-width:none;padding:0}
   .top{background:#fff;color:#000;border-bottom:2px solid #242424;padding:0 0 8px;margin-bottom:10px;box-shadow:none}
@@ -251,7 +297,6 @@ body.drag-over::after{content:'Отпустите файл черновика (.
   .rule-err{display:none!important}
   /* Печать только приказа о применении ИВ */
   body.print-order .top,
-  body.print-order .subnav,
   body.print-order #sec-general,
   body.print-order #sec-rules-2027,
   body.print-order #sec-objects,
@@ -260,13 +305,23 @@ body.drag-over::after{content:'Отпустите файл черновика (.
   body.print-order #res-body > .sec-head,
   body.print-order #res-body > .panel:not(#panel-order){display:none!important}
   body.print-order #panel-order{border:none;box-shadow:none;padding:0;margin:0;page:order}
+  body.print-order #panel-order>.sec-head{display:none!important}
   body.print-order .order-hint{display:none!important}
-  body.print-order .order-doc{max-width:none}
-  body.print-order .order-doc input,body.print-order .order-doc textarea{border:none;padding:0;background:transparent;resize:none}
+  body.print-order .order-doc{max-width:none;border:none;box-shadow:none;border-radius:0;padding:0;font-size:12pt;line-height:1.35}
+  body.print-order .order-doc input,body.print-order .order-doc textarea{border:none;padding:0;background:transparent;resize:none;border-radius:0;font-size:12pt}
+  body.print-order .order-field .lbl,body.print-order .order-meta .lbl{display:none!important}
+  body.print-order .order-org-input{text-align:center;font-size:12pt!important}
+  body.print-order .order-kind{font-size:18pt;margin:10pt 0 4pt}
+  body.print-order .order-date-line{margin-bottom:10pt}
   body.print-order .order-doc textarea{height:auto;min-height:0;overflow:visible}
-  body.print-order .order-orders{min-height:90px}
-  body.print-order .tbl-order{min-width:0}
-  body.print-order .order-sign{break-inside:avoid}
+  body.print-order .order-orders{min-height:0}
+  body.print-order .tbl-order{min-width:0;font-size:9pt}
+  body.print-order .tbl-order th,body.print-order .tbl-order td{padding:3pt 4pt}
+  body.print-order .tbl-order .cell-note{display:inline;font-size:8pt}
+  body.print-order .tbl-order .cell-note:first-of-type::before{content:' — '}
+  body.print-order .order-doc .table-wrap{overflow:visible;border-color:#555}
+  body.print-order .order-sign,body.print-order .tbl-order tr{break-inside:avoid}
+  body.print-order .order-foot{color:#555}
   /* Печать только регистра «ИВ в затраты» */
   body.print-register .top,
   body.print-register #sec-general,
@@ -310,14 +365,6 @@ body.drag-over::after{content:'Отпустите файл черновика (.
     </div>
   </div>
 </header>
-<nav class="subnav no-print" aria-label="Разделы">
-  <div class="wrap subnav-inner">
-    <a class="subnav-link active" href="#top">Главная страница</a>
-    <a class="subnav-link" href="#sec-rules-2027">Кодексы</a>
-    <a class="subnav-link" href="#sec-objects">Классификаторы</a>
-    <a class="subnav-link" href="#results">Рекомендации</a>
-  </div>
-</nav>
 <main class="wrap">
 
 <section class="panel" id="sec-general">
@@ -365,10 +412,68 @@ body.drag-over::after{content:'Отпустите файл черновика (.
     <div class="no-print" style="display:flex;gap:8px;flex-wrap:wrap">
       <button type="button" class="btn primary" id="add-os">+ Объект основного средства</button>
       <button type="button" class="btn primary" id="add-inv">+ Вложения в реконструкцию</button>
+      <button type="button" class="btn" id="add-shot" title="Вставить или загрузить скриншот и перенести данные в форму объекта">Заполнить по скриншоту</button>
+    </div>
+  </div>
+  <div id="shot-panel" class="shot-panel no-print" hidden>
+    <div class="sec-head" style="margin-bottom:6px">
+      <h3>Заполнение по скриншоту</h3>
+      <button type="button" class="btn small" id="shot-close">Закрыть</button>
+    </div>
+    <p class="sec-hint">Вставьте скриншот (Ctrl+V), перетащите файл изображения в рамку или выберите файл. Изображение остаётся в памяти браузера и никуда не отправляется; автоматическое распознавание текста офлайн не выполняется. Сверяйте значения с изображением и вписывайте их в форму — или вставьте текст со скриншота в поле «Текст» и нажмите «Разобрать текст в форму» (строки вида «Наименование: …», «Шифр: …», «Первоначальная стоимость: …» или строки таблицы «показатель → значение» через табуляцию). Пустые поля так и остаются пустыми.</p>
+    <div class="shot-grid">
+      <div class="shot-left">
+        <div class="shot-drop" id="shot-drop">
+          <div class="btn-row">
+            <button type="button" class="btn small" id="shot-choose">Выбрать изображение</button>
+            <input type="file" id="shot-file" accept="image/*" hidden>
+            <label class="shot-zoom" for="shot-zoom">Масштаб <input type="range" id="shot-zoom" min="50" max="250" value="100" step="10"> <span id="shot-zoom-val">100 %</span></label>
+          </div>
+          <div class="shot-status" id="shot-status" aria-live="polite">Скриншот ещё не вставлен.</div>
+          <div class="shot-preview-wrap" id="shot-preview-wrap" hidden><img id="shot-preview" alt="Вставленный скриншот"></div>
+        </div>
+      </div>
+      <div class="shot-right">
+        <div class="shot-form">
+          <div class="grid">
+            <label class="field" for="shot-type"><span class="lbl">Вид объекта</span>
+              <select id="shot-type"><option value="os">Объект основного средства</option><option value="inv">Вложения в реконструкцию</option></select></label>
+            <label class="field span-2" for="shot-name"><span class="lbl">Наименование объекта</span>
+              <input id="shot-name" type="text" autocomplete="off" placeholder="как на скриншоте"></label>
+            <label class="field" for="shot-invNo"><span class="lbl">Инвентарный номер</span>
+              <input id="shot-invNo" type="text" autocomplete="off" placeholder="если есть"></label>
+            <label class="field" for="shot-code"><span class="lbl">Шифр объекта</span>
+              <input id="shot-code" type="text" inputmode="numeric" maxlength="5" autocomplete="off" placeholder="5 цифр"></label>
+            <label class="field" for="shot-sign"><span class="lbl">Признак</span>
+              <select id="shot-sign"></select></label>
+            <label class="field" for="shot-entrepreneurial"><span class="lbl">Используется в предпринимательской деятельности?</span>
+              <select id="shot-entrepreneurial"><option value="">— не выбрано —</option><option value="yes">да</option><option value="no">нет</option></select></label>
+            <label class="field" for="shot-initialCost" data-shot-for="os"><span class="lbl">Первоначальная стоимость, руб.</span>
+              <input id="shot-initialCost" type="text" inputmode="decimal" autocomplete="off" placeholder="например: 1 200,00"></label>
+            <label class="field" for="shot-acceptDate" data-shot-for="os"><span class="lbl">Дата принятия к бухгалтерскому учёту</span>
+              <input id="shot-acceptDate" type="date"></label>
+            <label class="field" for="shot-amortMonth" data-shot-for="os"><span class="lbl">Месяц начала начисления амортизации</span>
+              <input id="shot-amortMonth" type="month"></label>
+            <label class="field" for="shot-investCost" data-shot-for="inv" hidden><span class="lbl">Стоимость вложений (справочно), руб.</span>
+              <input id="shot-investCost" type="text" inputmode="decimal" autocomplete="off"></label>
+            <label class="field" for="shot-calcCost" data-shot-for="inv" hidden><span class="lbl">Стоимость для расчёта ИВ, руб.</span>
+              <input id="shot-calcCost" type="text" inputmode="decimal" autocomplete="off"></label>
+            <label class="field" for="shot-increaseDate" data-shot-for="inv" hidden><span class="lbl">Дата увеличения первоначальной стоимости</span>
+              <input id="shot-increaseDate" type="date"></label>
+          </div>
+          <div class="btn-row" style="margin:10px 0">
+            <button type="button" class="btn primary" id="shot-add">Добавить объект по этим данным</button>
+            <button type="button" class="btn small" id="shot-clear-form">Очистить форму</button>
+          </div>
+          <label class="field" for="shot-text"><span class="lbl">Текст со скриншота или из буфера (необязательно)</span>
+            <textarea id="shot-text" rows="3" placeholder="Например: Наименование: станок токарный; Шифр: 41003; Инвентарный номер: 00123; Первоначальная стоимость: 12 500,00; Дата принятия к учёту: 15.01.2026; Месяц начала амортизации: 02.2026"></textarea></label>
+          <button type="button" class="btn small" id="shot-parse" style="margin-top:6px">Разобрать текст в форму</button>
+        </div>
+      </div>
     </div>
   </div>
   <div id="objects-list" class="obj-list"></div>
-  <div id="objects-empty" class="empty">Объекты ещё не добавлены. Нажмите «+ Объект основного средства» или «+ Вложения в реконструкцию».</div>
+  <div id="objects-empty" class="empty">Объекты ещё не добавлены. Нажмите «+ Объект основного средства», «+ Вложения в реконструкцию» или «Заполнить по скриншоту».</div>
 </section>
 
 <section id="results" class="results">
@@ -386,7 +491,13 @@ body.drag-over::after{content:'Отпустите файл черновика (.
     <div class="panel" id="panel-register">
       <div class="sec-head" style="margin-bottom:8px">
         <h3 style="margin:0">Регистр «ИВ в затраты»</h3>
-        <button type="button" class="btn small no-print" id="btn-print-register">Печать регистра</button>
+        <div class="btn-row no-print">
+          <button type="button" class="btn small" id="btn-copy-register" title="Скопировать таблицу регистра в буфер обмена (вставляется в Excel и Word)">Копировать таблицу</button>
+          <button type="button" class="btn small" id="btn-csv-register" title="Скачать регистр в CSV (разделитель ;, кодировка UTF-8 с BOM)">Скачать CSV</button>
+          <button type="button" class="btn small" id="btn-xlsx-register" title="Скачать книгу Excel: лист регистра за выбранный год и лист проверки лимитов">Скачать XLSX</button>
+          <button type="button" class="btn small" id="btn-print-register">Печать регистра</button>
+          <span class="export-status" id="reg-export-status" aria-live="polite"></span>
+        </div>
       </div>
       <div id="res-register"></div>
     </div>
@@ -397,7 +508,11 @@ body.drag-over::after{content:'Отпустите файл черновика (.
     <div class="panel" id="panel-order">
       <div class="sec-head" style="margin-bottom:8px">
         <h3 style="margin:0">Приказ о применении ИВ</h3>
-        <button type="button" class="btn small no-print" id="btn-print-order">Печать приказа</button>
+        <div class="btn-row no-print">
+          <button type="button" class="btn small" id="btn-word-order" title="Скачать приказ в Word (.docx) — редактируемый документ с шапкой, таблицей объектов и подписью">Скачать в Word</button>
+          <button type="button" class="btn small" id="btn-print-order">Печать приказа</button>
+          <span class="export-status" id="order-export-status" aria-live="polite"></span>
+        </div>
       </div>
       <div id="res-order"></div>
     </div>
@@ -460,7 +575,7 @@ const OPT = {
     ['0', 'нет (общий порядок)'],
     ['1', '1 — Указ № 448 (ставка 150 %, включение в затраты 12 кв. = 3 года)'],
     ['2', '2 — Указ № 92 (электромобиль, 100 %)'],
-    ['3', '3 — арендное жильё (40 %, срок 5 лет)']
+    ['3', '3 — арендное жильё (20 %, срок 5 лет)']
   ],
   entrepreneurial: [['', '— не выбрано —'], ['yes', 'да'], ['no', 'нет']],
   buildingPurpose: [
@@ -519,7 +634,11 @@ const RULE_DEFAULTS_2026 = {
   rateGroup1: 20, rateGroup2: 40,
   rateSign1: 150, periodSign1Q: 12,
   rateSign2: 100,
-  rateSign3: 40,
+  /* Арендное жильё относится к зданиям (абз. 3 ч. 2 подп. 2.2 п. 2 ст. 170 НК: жилые дома
+     исключены, «кроме арендного жилья, общежитий…»), поэтому предельный размер ИВ — 20 %
+     (абз. 2 ч. 2 подп. 2.2 п. 2 ст. 170 НК), а не 40 %, как по машинам и оборудованию.
+     Срок восстановления — 5 лет (подп. 3.28 п. 3 ст. 174 НК). */
+  rateSign3: 20,
   periodGeneralQ: 8,
   restoreYears: 3, restoreYearsSign3: 5,
   minServiceYears: 5,
@@ -609,16 +728,19 @@ const STATUS = {
 };
 
 /* ==== 3. Состояние ==== */
+const ORDER_PREAMBLE = 'В соответствии с подпунктом 2.2 пункта 2 статьи 170 Налогового кодекса Республики Беларусь ПРИКАЗЫВАЮ:';
+const LEGACY_ORDER_PREAMBLE_328 = 'В соответствии с подпунктом 3.28 пункта 3 статьи 174 Налогового кодекса Республики Беларусь ПРИКАЗЫВАЮ:';
 function defaultOrder() {
   return {
     orgName: '', docNo: '', docDate: '', place: '',
     title: 'О применении инвестиционного вычета',
-    preamble: 'В соответствии с подпунктом 3.28 пункта 3 статьи 174 Налогового кодекса Республики Беларусь ПРИКАЗЫВАЮ:',
+    /* Основание — применение ИВ (подп. 2.2 п. 2 ст. 170 НК), а не восстановление ИВ (подп. 3.28 п. 3 ст. 174 НК). */
+    preamble: ORDER_PREAMBLE,
     orders: '1. Применить инвестиционный вычет по объектам, указанным в таблице, в суммах и в период включения в затраты согласно расчёту.\n2. Включить суммы инвестиционного вычета в затраты в порядке и сроки, установленные Налоговым кодексом Республики Беларусь.\n3. Контроль за исполнением настоящего приказа оставляю за собой.',
     signerRole: 'Директор', signerName: '', executor: ''
   };
 }
-let state = { orgName: '', orgType: '', orgRegimes: '', objects: [], rulesYear: '2026', rules2027: makeRules2027Raw(), registerYear: '2026', order: defaultOrder() };
+let state = { orgName: '', orgType: '', orgRegimes: '', objects: [], rulesYear: '2026', rules2027: makeRules2027Raw(), registerYear: '2026', controlQuarter: '', order: defaultOrder() };
 let uid = 0;
 const cards = new Map();
 const collapsedCards = new Set();
@@ -1262,6 +1384,102 @@ function regRowTotalsAll(o) {
   }
   return { year: total, filled: filled, invalid: invalid, invalidList: invalidList };
 }
+/* ==== 6.2. Проверка лимита ИВ по периодам включения ==== */
+function z0(x) { return Math.abs(x) < 1e-9 ? 0 : x; }
+function quarterIdxFromDate(d) { return d.getFullYear() * 4 + Math.floor(d.getMonth() / 3); }
+function quarterLabel(idx) {
+  idx = Math.round(+idx);
+  const q = ((idx % 4) + 4) % 4;
+  return QUARTERS[q] + ' кв. ' + Math.floor(idx / 4);
+}
+/* Контрольный квартал: выбранный в интерфейсе (state.controlQuarter, индекс «год*4 + квартал»)
+   либо текущий календарный квартал по часам компьютера. */
+function currentControlQuarterIdx() {
+  const s = state && state.controlQuarter != null ? String(state.controlQuarter).trim() : '';
+  if (/^\d+$/.test(s)) return parseInt(s, 10);
+  return quarterIdxFromDate(new Date());
+}
+function limitInfo(r, asOfIdx) {
+  const q = asOfIdx == null ? currentControlQuarterIdx() : Math.round(+asOfIdx);
+  const sum = r && r.sum != null && isFinite(r.sum) ? r.sum : 0;
+  const o = r.obj;
+  const info = {
+    objId: o.id, asOfIdx: q, sum: sum, included: 0, inPeriod: 0, after: 0,
+    remaining: 0, excess: 0, filled: 0, invalid: 0, invalidList: [],
+    periodStart: r.period ? r.period.startIdx : null, periodEnd: r.period ? r.period.endIdx : null,
+    lastQuarterText: r.period ? quarterLabel(r.period.endIdx) : '',
+    state: 'planned', label: '', message: '', warnOneQuarter: false
+  };
+  for (const y of regYearKeys(o)) {
+    const t = regRowTotals(o, y);
+    info.filled += t.filled; info.invalid += t.invalid;
+    for (let i = 0; i < 12; i++) {
+      const v = t.vals[i];
+      if (v.invalid) info.invalidList.push(MONTHS[i] + ' ' + y);
+      if (v.empty || v.invalid) continue;
+      const qidx = (+y) * 4 + Math.floor(i / 3);
+      info.included += v.value;
+      if (r.period) {
+        if (qidx >= r.period.startIdx && qidx <= r.period.endIdx) info.inPeriod += v.value;
+        else if (qidx > r.period.endIdx) info.after += v.value;
+      }
+    }
+  }
+  info.included = z0(info.included); info.inPeriod = z0(info.inPeriod); info.after = z0(info.after);
+  const rem = sum - info.included;
+  info.remaining = rem > 1e-9 ? z0(rem) : 0;
+  info.excess = rem < -1e-9 ? z0(-rem) : 0;
+  const money = function (x) { return fmtMoney(x); };
+  if (info.excess > 0) { info.state = 'excess'; info.label = 'Превышение'; info.message = 'включено ' + money(info.included) + ' — больше суммы ИВ ' + money(sum) + ' на ' + money(info.excess) + '; превышение недопустимо'; }
+  else if (!r.period) { info.state = 'noperiod'; info.label = 'Период не рассчитан'; info.message = 'период включения не рассчитан (' + periodMissingText(r) + ') — лимит по кварталам проверить нельзя'; }
+  else if (info.after > 0) { info.state = 'outside'; info.label = 'Вне периода'; info.message = 'включено ' + money(info.after) + ' за пределами периода включения (последний квартал — ' + info.lastQuarterText + ')'; }
+  else if (info.remaining <= 0) { info.state = 'done'; info.label = 'Включено полностью'; info.message = 'ИВ включён в затраты полностью (' + money(info.included) + ' из ' + money(sum) + ')'; }
+  else if (q < r.period.startIdx) { info.state = 'before'; info.label = 'Период не начался'; info.message = 'период включения ещё не начался (' + quarterLabel(r.period.startIdx) + '); осталось включить ' + money(info.remaining); }
+  else if (q > r.period.endIdx) { info.state = 'expired'; info.label = 'Период истёк'; info.message = 'период включения истёк (' + info.lastQuarterText + '), осталось включить ' + money(info.remaining) + ' — в текущем периоде включить уже нельзя'; }
+  else if (q === r.period.endIdx) { info.state = 'last'; info.label = 'Последний квартал'; info.message = 'идёт последний квартал периода включения (' + info.lastQuarterText + '): осталось включить ' + money(info.remaining) + ' до конца квартала'; }
+  else if (q === r.period.endIdx - 1) { info.state = 'warn'; info.warnOneQuarter = true; info.label = 'Остался один квартал'; info.message = 'до конца периода включения остался один квартал (последний квартал — ' + info.lastQuarterText + '): осталось включить ' + money(info.remaining); }
+  else { info.state = 'planned'; info.label = 'В пределах периода'; info.message = 'в пределах периода включения; осталось включить ' + money(info.remaining) + ' (последний квартал — ' + info.lastQuarterText + ')'; }
+  if (info.invalid > 0) info.message += '; есть некорректные значения (' + info.invalid + ') — исправьте их';
+  return info;
+}
+function limitInfos(list, asOfIdx) {
+  const q = asOfIdx == null ? currentControlQuarterIdx() : Math.round(+asOfIdx);
+  return list.filter(function (r) { return r.status === 'ok'; }).map(function (r) { return { r: r, info: limitInfo(r, q) }; });
+}
+function limitTotals(rows) {
+  const t = { sum: 0, included: 0, remaining: 0, excess: 0, after: 0, invalid: 0, done: 0, warn: 0, last: 0, expired: 0, outside: 0, excessN: 0, noperiod: 0, before: 0, planned: 0 };
+  for (const row of rows) {
+    const i = row.info;
+    t.sum += i.sum; t.included += i.included; t.remaining += i.remaining; t.excess += i.excess; t.after += i.after; t.invalid += i.invalid;
+    if (i.state === 'done') t.done++;
+    if (i.state === 'warn') t.warn++;
+    if (i.state === 'last') t.last++;
+    if (i.state === 'expired') t.expired++;
+    if (i.state === 'outside') t.outside++;
+    if (i.state === 'excess') t.excessN++;
+    if (i.state === 'noperiod') t.noperiod++;
+    if (i.state === 'before') t.before++;
+    if (i.state === 'planned') t.planned++;
+  }
+  t.sum = z0(t.sum); t.included = z0(t.included); t.remaining = z0(t.remaining); t.excess = z0(t.excess); t.after = z0(t.after);
+  return t;
+}
+/* Кварталы для выпадающего списка «Контрольный квартал»: от самого раннего начала периода
+   (не более чем на 8 кварталов назад от текущего) до самого позднего конца периода. */
+function controlQuarterOptions(list, asOfIdx) {
+  const nowQ = quarterIdxFromDate(new Date());
+  let minQ = nowQ - 4, maxQ = nowQ + 4;
+  list.forEach(function (r) {
+    if (r.status !== 'ok' || !r.period) return;
+    if (r.period.startIdx < minQ) minQ = r.period.startIdx;
+    if (r.period.endIdx > maxQ) maxQ = r.period.endIdx;
+  });
+  if (asOfIdx != null) { if (asOfIdx < minQ) minQ = asOfIdx; if (asOfIdx > maxQ) maxQ = asOfIdx; }
+  const out = [];
+  for (let q = minQ; q <= maxQ; q++) out.push(q);
+  return out;
+}
+
 function daysBetween(a, b) {
   const ua = Date.UTC(a.getFullYear(), a.getMonth(), a.getDate());
   const ub = Date.UTC(b.getFullYear(), b.getMonth(), b.getDate());
@@ -1360,7 +1578,7 @@ function cardHtml(o, idx) {
       '<span class="fhint">От неё считаются период включения (с квартала месяца), срок восстановления (+' + yearsWord(R.restoreYears) + ', для арендного жилья +' + yearsWord(R.restoreYearsSign3) + ') и закрытие ранних клеток регистра.</span></label>');
   }
   f.push(fieldWrap(o, 'sign', 'Признак' + reqStar('sign'), selectHtml(o, 'sign', signOptions(), p),
-    '1 — Указ № 448: ставка ' + fmtRate(R.rateSign1) + ' %, период включения ИВ в затраты — ' + quartersWord(R.periodSign1Q) + '; 2 — Указ № 92, электромобиль: ставка ' + fmtRate(R.rateSign2) + ' %; 3 — арендное жильё: срок восстановления ' + yearsWord(R.restoreYearsSign3) + ' (нормативный срок службы — ' + yearsWord(R.minServiceYears) + ' и более). «Нет» — общий порядок.'));
+    '1 — Указ № 448: ставка ' + fmtRate(R.rateSign1) + ' %, период включения ИВ в затраты — ' + quartersWord(R.periodSign1Q) + '; 2 — Указ № 92, электромобиль: ставка ' + fmtRate(R.rateSign2) + ' %; 3 — арендное жильё: срок восстановления ' + yearsWord(R.restoreYearsSign3) + ', предельный размер ИВ — ' + fmtRate(R.rateSign3) + ' % (арендное жильё относится к зданиям, поэтому ставка как по зданиям и сооружениям; нормативный срок службы — ' + yearsWord(R.minServiceYears) + ' и более). «Нет» — общий порядок.'));
 
   f.push('<fieldset class="sub-block"><legend>Ограничения</legend><div class="restrict-list">');
   f.push(restrictRow(o, 'commissionTerm', 'Срок службы, установленный решением комиссии по проведению амортизационной политики, лет', textInputHtml(o, 'commissionTerm', 'если установлен, например: 5'),
@@ -1824,49 +2042,112 @@ function renderRestore(list) {
 function registerTotals(list, yearArg) {
   const y = yearArg == null ? registerYear() : String(yearArg);
   const ok = list.filter(function (r) { return r.status === 'ok'; });
-  const rows = ok.map(function (r) { return { r: r, t: regRowTotals(r.obj, y) }; });
+  /* t — итоги выбранного года; all — итоги по всем годам (для остатка и проверки лимита):
+     ИВ может включаться частями в разных годах, поэтому остаток считается нарастающим итогом. */
+  const rows = ok.map(function (r) { return { r: r, t: regRowTotals(r.obj, y), all: regRowTotalsAll(r.obj) }; });
   const totalIV = ok.reduce(function (s, r) { return s + (r.sum || 0); }, 0);
   const m = Array(12).fill(0);
-  let year = 0, filled = 0, invalid = 0;
+  let year = 0, filled = 0, invalid = 0, allIncluded = 0;
   for (const row of rows) {
     for (let i = 0; i < 12; i++) m[i] += row.t.m[i];
     year += row.t.year; filled += row.t.filled; invalid += row.t.invalid;
+    allIncluded += row.all.year;
   }
   const q = [0, 1, 2, 3].map(function (i) { return m[3 * i] + m[3 * i + 1] + m[3 * i + 2]; });
-  return { ok: ok, rows: rows, totalIV: totalIV, m: m, q: q, year: year, filled: filled, invalid: invalid, cells: ok.length * 12, remainder: normZero(totalIV - year), regYear: y };
+  return {
+    ok: ok, rows: rows, totalIV: totalIV, m: m, q: q, year: year, filled: filled, invalid: invalid, cells: ok.length * 12,
+    allIncluded: normZero(allIncluded), allInvalid: rows.reduce(function (s, row) { return s + row.all.invalid; }, 0),
+    remainder: normZero(totalIV - allIncluded), yearRemainder: normZero(totalIV - year), regYear: y
+  };
 }
 function renderRegisterNotes(list, yearArg) {
   const rt = registerTotals(list, yearArg);
   if (!rt.ok.length) return '';
-  const invalidNames = [];
-  let html = '<div class="alert ' + (rt.filled === 0 ? 'warn' : '') + '"><strong>Пустая клетка — «не вписано» (не ноль).</strong> Заполнено ' + rt.filled + ' из ' + rt.cells + ' клеток. Недоиспользованная сумма = сумма ИВ − итого включено за год; отрицательное значение означает превышение.</div>';
+  let html = '<div class="alert ' + (rt.filled === 0 ? 'warn' : '') + '"><strong>Пустая клетка — «не вписано» (не ноль).</strong> Заполнено ' + rt.filled + ' из ' + rt.cells + ' клеток за ' + rt.regYear + ' год. Недоиспользованная сумма (остаток) = сумма ИВ − всё включённое за все годы, нарастающим итогом; отрицательное значение означает превышение.</div>';
   const items = [];
-  let anyExcess = false;
+  let anyExcess = false, anyInvalid = false;
   for (const row of rt.rows) {
-    const r = row.r, t = row.t, o = r.obj;
+    const r = row.r, all = row.all, o = r.obj;
     const label = r.shortLabel + (trimStr(o.name) ? ' («' + trimStr(o.name) + '»)' : '');
-    const badMonths = [];
-    for (let i = 0; i < 12; i++) if (t.vals[i].invalid) badMonths.push(MONTHS[i]);
-    if (badMonths.length) {
-      items.push('Объект ' + label + ': некорректные значения за ' + badMonths.join(', ') + ' (не число или меньше нуля) — исправьте; в расчёте учтены как 0.');
+    if (all.invalidList.length) {
+      anyInvalid = true;
+      items.push('Объект ' + label + ': некорректные значения за ' + all.invalidList.join(', ') + ' (не число или меньше нуля) — исправьте; в расчёте учтены как 0.');
     }
-    const rem = normZero(r.sum - t.year);
+    const rem = normZero(r.sum - all.year);
     if (rem < -1e-9) {
       anyExcess = true;
-      items.push('Объект ' + label + ': включено ' + fmtMoney(t.year) + ' — больше суммы ИВ ' + fmtMoney(r.sum) + ' на ' + fmtMoney(Math.abs(rem)) + '. Проверьте суммы: превышение недопустимо.');
-    } else if (rem > 1e-9 && t.filled > 0) {
-      items.push('Объект ' + label + ': включено ' + fmtMoney(t.year) + ' из ' + fmtMoney(r.sum) + '; недоиспользованная сумма — ' + fmtMoney(rem) + '.');
+      items.push('Объект ' + label + ': включено всего ' + fmtMoney(all.year) + ' — больше суммы ИВ ' + fmtMoney(r.sum) + ' на ' + fmtMoney(Math.abs(rem)) + '. Проверьте суммы: превышение недопустимо.');
+    } else if (rem > 1e-9 && all.filled > 0) {
+      items.push('Объект ' + label + ': включено всего ' + fmtMoney(all.year) + ' из ' + fmtMoney(r.sum) + '; осталось включить ' + fmtMoney(rem) + '.');
     }
   }
   if (items.length) {
-    html += '<div class="alert ' + (anyExcess || rt.invalid ? 'bad' : 'warn') + '"><strong>' + (anyExcess || rt.invalid ? 'Требует проверки:' : 'Недоиспользованные суммы по объектам:') + '</strong><ul>' +
+    html += '<div class="alert ' + (anyExcess || anyInvalid ? 'bad' : 'warn') + '"><strong>' + (anyExcess || anyInvalid ? 'Требует проверки:' : 'Остаток по объектам (с учётом всех лет):') + '</strong><ul>' +
       items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></div>';
-  } else if (rt.filled > 0 && rt.invalid === 0 && rt.year > rt.totalIV - 1e-9) {
-    html += '<div class="alert ok"><strong>Регистр заполнен на всю сумму ИВ:</strong> включено ' + fmtMoney(rt.year) + ' из ' + fmtMoney(rt.totalIV) + ', недоиспользованной суммы нет.</div>';
+  } else if (rt.filled > 0 && rt.allInvalid === 0 && rt.allIncluded > rt.totalIV - 1e-9) {
+    html += '<div class="alert ok"><strong>Регистр заполнен на всю сумму ИВ:</strong> включено всего ' + fmtMoney(rt.allIncluded) + ' из ' + fmtMoney(rt.totalIV) + ', недоиспользованной суммы нет.</div>';
   }
-  if (rt.totalIV > 0 && Math.abs(rt.year) < 1e-9 && rt.filled === 0) {
+  if (rt.totalIV > 0 && Math.abs(rt.allIncluded) < 1e-9 && rt.filled === 0) {
     html += '<div class="alert warn">Пока в регистр ничего не вписано, недоиспользованная сумма равна общей сумме ИВ (' + fmtMoney(rt.totalIV) + '); это предварительная величина, а не окончательная.</div>';
   }
+  return html;
+}
+/* Сводка «сколько ИВ включено / осталось / последний квартал включения» и предупреждение
+   за квартал до конца периода (а также в последнем квартале, после истечения периода,
+   при превышении и при включении сумм за пределами периода). */
+function renderLimitSummary(list, asOfIdx) {
+  const q = asOfIdx == null ? currentControlQuarterIdx() : Math.round(+asOfIdx);
+  const rows = limitInfos(list, q);
+  if (!rows.length) return '';
+  const t = limitTotals(rows);
+  const bad = t.excessN > 0 || t.outside > 0 || t.expired > 0 || t.invalid > 0 || t.after > 0;
+  const alertCls = bad ? 'bad' : (t.warn > 0 || t.last > 0 ? 'warn' : (t.remaining > 0 || t.noperiod > 0 ? 'info' : 'ok'));
+  const chipCls = bad ? 'bad' : (t.warn > 0 || t.last > 0 || t.remaining > 0 ? 'warn' : '');
+  let html = '<div class="limit-summary" data-limit-asof="' + q + '" data-limit-asof-text="' + esc(quarterLabel(q)) + '">' +
+    '<h4>Проверка лимита по периодам включения (контрольный квартал: ' + esc(quarterLabel(q)) + ')</h4>' +
+    '<div class="limit-grid">' +
+      '<div class="limit-chip"><span>Сумма ИВ по применимым объектам</span><b data-limit-total>' + fmtMoney(t.sum) + '</b></div>' +
+      '<div class="limit-chip"><span>Включено в затраты всего (все годы)</span><b data-limit-included>' + fmtMoney(t.included) + '</b></div>' +
+      '<div class="limit-chip' + (t.remaining > 0 ? ' ' + chipCls : '') + '"><span>Осталось включить</span><b data-limit-remaining>' + fmtMoney(t.remaining) + '</b></div>' +
+      '<div class="limit-chip' + (bad ? ' bad' : '') + '"><span>Превышение / вне периода</span><b data-limit-excess>' + (t.excess > 0 || t.after > 0 ? fmtMoney(t.excess + t.after) : '—') + '</b></div>' +
+    '</div>';
+  const alerts = [];
+  for (const row of rows) {
+    const i = row.info, r = row.r;
+    const label = r.shortLabel + (trimStr(r.obj.name) ? ' («' + trimStr(r.obj.name) + '»)' : '');
+    if (i.state === 'warn') alerts.push('<strong>' + esc(label) + '</strong> — остался один квартал до конца периода включения (последний квартал — ' + esc(i.lastQuarterText) + '). Осталось включить ' + fmtMoney(i.remaining) + '.');
+    else if (i.state === 'last') alerts.push('<strong>' + esc(label) + '</strong> — идёт последний квартал периода включения (' + esc(i.lastQuarterText) + '). Осталось включить ' + fmtMoney(i.remaining) + ' до конца квартала.');
+    else if (i.state === 'expired') alerts.push('<strong>' + esc(label) + '</strong> — период включения истёк (' + esc(i.lastQuarterText) + '), осталось включить ' + fmtMoney(i.remaining) + '. Включить остаток в текущем периоде уже нельзя.');
+    else if (i.state === 'excess') alerts.push('<strong>' + esc(label) + '</strong> — превышение: ' + esc(i.message) + '.');
+    else if (i.state === 'outside') alerts.push('<strong>' + esc(label) + '</strong> — ' + esc(i.message) + '.');
+    else if (i.state === 'noperiod') alerts.push('<strong>' + esc(label) + '</strong> — ' + esc(i.message) + '.');
+    else if (i.state === 'before') alerts.push('<strong>' + esc(label) + '</strong> — ' + esc(i.message) + '.');
+    else if (i.state === 'planned' && i.filled > 0) alerts.push('<strong>' + esc(label) + '</strong> — ' + esc(i.message) + '.');
+  }
+  if (alerts.length) {
+    html += '<div class="alert ' + alertCls + '"><strong>' + (bad ? 'Проверка лимита: требует проверки' : (t.warn > 0 || t.last > 0 ? 'Проверка лимита: приближается конец периода включения' : 'Проверка лимита')) + ':</strong><ul>' +
+      alerts.map(function (x) { return '<li>' + x + '</li>'; }).join('') + '</ul></div>';
+  } else if (t.done > 0) {
+    html += '<div class="alert ok"><strong>Проверка лимита:</strong> ИВ включён в затраты полностью по всем применимым объектам (' + fmtMoney(t.included) + ' из ' + fmtMoney(t.sum) + ').</div>';
+  }
+  html += '<div class="table-wrap"><table class="tbl tbl-limits"><thead><tr>' +
+    '<th>Объект</th><th class="num">Сумма ИВ, руб.</th><th class="num">Включено всего, руб.</th><th class="num">Осталось, руб.</th>' +
+    '<th>Период включения</th><th>Последний квартал включения</th><th>Проверка на ' + esc(quarterLabel(q)) + '</th></tr></thead><tbody>';
+  for (const row of rows) {
+    const i = row.info, r = row.r;
+    html += '<tr data-limit-row="' + esc(r.obj.id) + '" data-limit-state="' + esc(i.state) + '" data-limit-last="' + (r.period ? r.period.endIdx : '') + '" data-limit-remaining="' + i.remaining + '">' +
+      '<td>' + objectCell(r) + '</td>' +
+      '<td class="num">' + fmt(i.sum) + '</td>' +
+      '<td class="num" data-limit-included>' + fmt(i.included) + '</td>' +
+      '<td class="num' + (i.excess > 0 ? ' neg' : '') + '" data-limit-remaining>' + (i.excess > 0 ? '-' + fmt(i.excess) : fmt(i.remaining)) + '</td>' +
+      '<td>' + (r.period ? esc(r.period.text) : '<span class="warn-text">не рассчитан</span>') + '</td>' +
+      '<td><strong>' + (r.period ? esc(i.lastQuarterText) : '—') + '</strong></td>' +
+      '<td><span class="badge ' + ({ done: 'ok', planned: 'gray', before: 'gray', warn: 'warn', last: 'warn', expired: 'bad', excess: 'bad', outside: 'bad', noperiod: 'warn' }[i.state] || 'gray') + '">' + esc(i.label) + '</span>' +
+      '<span class="cell-note">' + esc(i.message) + '</span></td></tr>';
+  }
+  html += '</tbody><tfoot><tr><td>Итого по применимым объектам (' + rows.length + ')</td>' +
+    '<td class="num">' + fmt(t.sum) + '</td><td class="num">' + fmt(t.included) + '</td><td class="num' + (t.excess > 0 ? ' neg' : '') + '">' + (t.excess > 0 ? '-' + fmt(t.excess) : fmt(t.remaining)) + '</td>' +
+    '<td colspan="3">Остаток считается по всем годам: сумма ИВ минус всё включённое в регистре. Предупреждение выводится за квартал до последнего квартала периода включения (и в последнем квартале, если остаток не включён).</td></tr></tfoot></table></div></div>';
   return html;
 }
 function renderRegister(list) {
@@ -1884,23 +2165,29 @@ function renderRegister(list) {
     (rulesYr === 2027 ? '<br><strong>Правила:</strong> 2027 г. — по Закону от 11.12.2026 № 179-З (значения 2026 г. + исключение по каршерингу для всех транспортных средств: подп. 3.28 п. 3 ст. 174 НК, абзац 4 п. 47 ст. 1; иные изменения Закона на расчёт ИВ не влияют)' : '') + '</div>' +
     '<div class="reg-title">Регистр включения инвестиционного вычета в затраты на ' + regYear + ' год<br><span>заполняется самостоятельно вручную · пустая клетка — «не вписано» (не ноль)</span></div>' +
     '<div class="draft-mark no-print">черновик · проверяется и подписывается самостоятельно</div></div>';
+  const cqNow = currentControlQuarterIdx();
+  const cqOpts = controlQuarterOptions(list, cqNow);
   html += '<div class="reg-year-bar no-print">' +
     '<button type="button" class="btn small" data-reg-year-nav="-1" id="reg-year-prev" aria-label="Предыдущий год регистра" title="Перейти к предыдущему году регистра">← ' + (regY - 1) + '</button>' +
     '<span class="reg-year-label">Год регистра: <strong data-reg-year="' + regYear + '">' + regYear + '</strong></span>' +
     '<button type="button" class="btn small" data-reg-year-nav="1" id="reg-year-next" aria-label="Следующий год регистра" title="Перейти к следующему году регистра">' + (regY + 1) + ' →</button>' +
-    '<span class="reg-year-hint">Регистр многолетний: суммы по каждому году хранятся отдельно. Ввод в клетки закрыт раньше месяца начала начисления амортизации (для вложений — месяца увеличения первоначальной стоимости).</span></div>';
+    '<label class="reg-control" for="reg-control-quarter">Контрольный квартал: <select id="reg-control-quarter">' +
+    cqOpts.map(function (qi) { return '<option value="' + qi + '"' + (qi === cqNow ? ' selected' : '') + '>' + esc(quarterLabel(qi)) + '</option>'; }).join('') +
+    '</select></label>' +
+    '<span class="reg-year-hint">Регистр многолетний: суммы по каждому году хранятся отдельно. Ввод в клетки закрыт раньше месяца начала начисления амортизации (для вложений — месяца увеличения первоначальной стоимости). Остаток считается по всем годам. Контрольный квартал нужен для проверки лимита и предупреждения за квартал до конца периода включения; по умолчанию — текущий квартал.</span></div>';
+  html += '<div id="reg-limits" class="reg-limits no-print">' + renderLimitSummary(list, cqNow) + '</div>';
   html += '<div class="table-wrap"><table class="tbl tbl-register"><thead><tr>' +
     '<th rowspan="2">Объект</th><th rowspan="2" class="num">Сумма ИВ, руб.</th>' +
     '<th colspan="12" style="text-align:center">Включено в затраты по месяцам ' + regYear + ' г., руб.</th>' +
     '<th colspan="4" style="text-align:center">Итоги нарастающим итогом, руб.</th>' +
-    '<th rowspan="2" class="num" title="Недоиспользованная сумма инвестиционного вычета: сумма ИВ минус итого включено за год">Остаток, руб.</th></tr><tr>' +
+    '<th rowspan="2" class="num" title="Остаток по объекту за все годы: сумма ИВ минус всё включённое в регистре (включая другие годы)">Остаток (всего), руб.</th></tr><tr>' +
     MONTH_SHORT.map(function (m) { return '<th class="num">' + m + '</th>'; }).join('') +
     '<th class="num">I кв.</th><th class="num">I–II кв.</th><th class="num">I–III кв.</th><th class="num">Год</th></tr></thead><tbody>';
   for (const row of rt.rows) {
     const r = row.r, t = row.t, o = r.obj;
     const code = trimStr(o.code);
     const name = trimStr(o.name);
-    const rem = normZero(r.sum - t.year);
+    const rem = normZero(r.sum - row.all.year);
     html += '<tr data-reg-row="' + o.id + '">' +
       '<td class="obj-cell"><strong>' + esc(r.shortLabel) + '</strong>' +
       '<span class="cell-note">' + (name ? esc(name) : '<span class="muted">наименование не вписано</span>') + '</span>' +
@@ -1922,7 +2209,7 @@ function renderRegister(list) {
       '<td class="num' + (rem < -1e-9 ? ' neg' : '') + '" data-reg-rem>' + fmt(rem) + '</td></tr>';
   }
   html += '</tbody><tfoot><tr>' +
-    '<td>Итого по применимым объектам (' + rt.ok.length + ')<span class="cell-note">вписано <span data-reg-foot="filled">' + rt.filled + '</span> из ' + rt.cells + '</span></td>' +
+    '<td>Итого по применимым объектам (' + rt.ok.length + ')<span class="cell-note">вписано за ' + regYear + ' год: <span data-reg-foot="filled">' + rt.filled + '</span> из ' + rt.cells + ' · включено всего: ' + fmt(rt.allIncluded) + '</span></td>' +
     '<td class="num" data-reg-foot="iv">' + fmt(rt.totalIV) + '</td>';
   for (let i = 0; i < 12; i++) html += '<td class="num" data-reg-foot="m' + i + '">' + fmt(normZero(rt.m[i])) + '</td>';
   html += '<td class="num" data-reg-foot="q0">' + fmt(normZero(rt.q[0])) + '</td>' +
@@ -1953,7 +2240,7 @@ function updateRegisterTotals(list) {
       if (i < 3) td.textContent = fmt(normZero(t.q[i]));
       else td.textContent = fmt(normZero(t.year));
     });
-    const rem = normZero(r.sum - t.year);
+    const rem = normZero(r.sum - row.all.year);
     const remTd = tr.querySelector('[data-reg-rem]');
     if (remTd) { remTd.textContent = fmt(rem); remTd.classList.toggle('neg', rem < -1e-9); }
     const filled = tr.querySelector('[data-reg-filled]');
@@ -1985,6 +2272,8 @@ function updateRegisterTotals(list) {
   foot('rem', fmt(rt.remainder), rt.remainder < -1e-9);
   const notes = document.getElementById('reg-notes');
   if (notes) notes.innerHTML = renderRegisterNotes(list, y);
+  const limits = document.getElementById('reg-limits');
+  if (limits) limits.innerHTML = renderLimitSummary(list);
 }
 
 function renderActions(list) {
@@ -2032,15 +2321,25 @@ function renderActions(list) {
 
   const rt = registerTotals(list);
   if (rt.ok.length) {
-    if (rt.invalid > 0) items.push('<strong>Регистр «ИВ в затраты»:</strong> есть некорректные значения (' + rt.invalid + ') — исправьте клетки, где не число или отрицательное число.');
-    if (rt.filled === 0) {
-      items.push('<strong>Регистр «ИВ в затраты»:</strong> не заполнен — впишите суммы ИВ, включённые в затраты, по месяцам января–декабря (пустая клетка — не ноль).');
+    const limRows = limitInfos(list);
+    const lt = limitTotals(limRows);
+    if (rt.allInvalid > 0) items.push('<strong>Регистр «ИВ в затраты»:</strong> есть некорректные значения (' + rt.allInvalid + ') — исправьте клетки, где не число или отрицательное число.');
+    if (rt.filled === 0 && rt.allIncluded === 0) {
+      items.push('<strong>Регистр «ИВ в затраты»:</strong> не заполнен — впишите суммы ИВ, включённые в затраты, по месяцам (пустая клетка — не ноль).');
     } else {
-      const rem = rt.remainder;
-      if (rem < -1e-9) items.push('<strong>Регистр «ИВ в затраты»:</strong> включено ' + fmtMoney(rt.year) + ' — больше суммы ИВ на ' + fmtMoney(Math.abs(rem)) + '. Проверьте суммы: превышение недопустимо.');
-      else if (rem > 1e-9) items.push('<strong>Регистр «ИВ в затраты»:</strong> включено ' + fmtMoney(rt.year) + ' из ' + fmtMoney(rt.totalIV) + '; недоиспользованная сумма ' + fmtMoney(rem) + '. Проверьте, не истёк ли период включения и нужно ли включить остаток.');
-      else if (rt.invalid === 0) items.push('<strong>Регистр «ИВ в затраты»:</strong> заполнен на всю сумму ИВ (' + fmtMoney(rt.totalIV) + '), недоиспользованной суммы нет.');
-      if (rt.filled < rt.cells) items.push('<strong>Регистр «ИВ в затраты»:</strong> заполнены не все клетки (' + rt.filled + ' из ' + rt.cells + '). Пустая клетка — «не вписано», а не ноль.');
+      if (lt.excess > 1e-9) items.push('<strong>Регистр «ИВ в затраты»:</strong> включено всего ' + fmtMoney(lt.included) + ' — больше суммы ИВ ' + fmtMoney(lt.sum) + ' на ' + fmtMoney(lt.excess) + '. Проверьте суммы: превышение недопустимо.');
+      else if (lt.remaining > 1e-9) items.push('<strong>Регистр «ИВ в затраты»:</strong> включено всего ' + fmtMoney(lt.included) + ' из ' + fmtMoney(lt.sum) + '; осталось включить ' + fmtMoney(lt.remaining) + '. Проверьте срок периода включения по каждому объекту.');
+      else if (rt.allInvalid === 0) items.push('<strong>Регистр «ИВ в затраты»:</strong> заполнен на всю сумму ИВ (' + fmtMoney(lt.sum) + '), недоиспользованной суммы нет.');
+      if (rt.filled < rt.cells) items.push('<strong>Регистр «ИВ в затраты»:</strong> заполнены не все клетки за ' + rt.regYear + ' год (' + rt.filled + ' из ' + rt.cells + '). Пустая клетка — «вписано не всё», а не ноль.');
+    }
+    for (const row of limRows) {
+      const i = row.info, lbl = row.r.shortLabel + (trimStr(row.r.obj.name) ? ' («' + trimStr(row.r.obj.name) + '»)' : '');
+      if (i.state === 'warn') items.push('<strong>' + esc(lbl) + ' — срок включения:</strong> остался один квартал до конца периода включения (последний квартал — ' + esc(i.lastQuarterText) + '). Осталось включить ' + fmtMoney(i.remaining) + '.');
+      else if (i.state === 'last') items.push('<strong>' + esc(lbl) + ' — срок включения:</strong> идёт последний квартал периода включения (' + esc(i.lastQuarterText) + '); осталось включить ' + fmtMoney(i.remaining) + ' до конца квартала.');
+      else if (i.state === 'expired') items.push('<strong>' + esc(lbl) + ' — срок включения:</strong> период включения истёк (' + esc(i.lastQuarterText) + '), осталось включить ' + fmtMoney(i.remaining) + ' — в текущем периоде включить уже нельзя.');
+      else if (i.state === 'outside') items.push('<strong>' + esc(lbl) + ' — срок включения:</strong> ' + esc(i.message) + '. Проверьте, в те ли кварталы вписаны суммы.');
+      else if (i.state === 'excess') items.push('<strong>' + esc(lbl) + ' — срок включения:</strong> ' + esc(i.message) + '.');
+      else if (i.state === 'noperiod') items.push('<strong>' + esc(lbl) + ' — срок включения:</strong> ' + esc(i.message) + '.');
     }
   }
 
@@ -2077,27 +2376,30 @@ function renderOrder(list) {
       '<td class="num"><strong>' + fmtMoney(r.sum) + '</strong></td>' +
       '<td class="period-cell"><strong class="period-value">' + (r.period ? esc(r.period.text) : '<span class="warn-text">не рассчитан</span>') + '</strong></td></tr>';
   }).join('');
-  return '<p class="order-hint no-print">Поля приказа редактируются; таблица объектов, сумм и периодов строится автоматически по объектам со статусом «ИВ применяется» и сохраняется вместе с черновиком.</p>' +
-    '<div class="order-doc" id="order-doc">' +
-      '<div class="order-top">' +
-        '<div class="order-top-col">' +
-          '<label class="order-field"><span class="lbl">Организация</span><input type="text" data-order-field="orgName" value="' + esc(orderValue('orgName')) + '" placeholder="наименование организации"></label>' +
-          '<label class="order-field"><span class="lbl">Место составления</span><input type="text" data-order-field="place" value="' + esc(orderValue('place')) + '" placeholder="город"></label>' +
-        '</div>' +
-        '<div class="order-top-col">' +
-          '<label class="order-field"><span class="lbl">Дата</span><input type="date" data-order-field="docDate" value="' + esc(orderValue('docDate')) + '"></label>' +
-          '<label class="order-field"><span class="lbl">Номер</span><input type="text" data-order-field="docNo" value="' + esc(orderValue('docNo')) + '" placeholder="№"></label>' +
-        '</div>' +
+  return '<p class="order-hint no-print">Поля приказа редактируются; таблица объектов, сумм и периодов строится автоматически по объектам со статусом «ИВ применяется» и сохраняется вместе с черновиком. Бланк оформлен как типовой приказ: шапка организации, «ПРИКАЗ», дата и номер, место составления, заголовок, преамбула со ссылкой на подп. 2.2 п. 2 ст. 170 НК (применение ИВ), перечень объектов, распоряжения и подпись. Кнопка «Скачать в Word» сохраняет редактируемый документ .docx, «Печать приказа» — печать на A4 книжной ориентации.</p>' +
+    '<div class="order-doc" id="order-doc" data-order-doc="1">' +
+      '<label class="order-field order-org-field"><span class="lbl">Организация (шапка бланка)</span><input class="order-org-input" type="text" data-order-field="orgName" value="' + esc(orderValue('orgName')) + '" placeholder="наименование организации"></label>' +
+      '<div class="order-kind">Приказ</div>' +
+      '<div class="order-date-line">' +
+        '<label class="order-meta"><span class="lbl">Дата</span><input type="date" data-order-field="docDate" value="' + esc(orderValue('docDate')) + '"></label>' +
+        '<label class="order-meta"><span class="lbl">Номер</span><input type="text" data-order-field="docNo" value="' + esc(orderValue('docNo')) + '" placeholder="№"></label>' +
+        '<label class="order-meta"><span class="lbl">Место составления</span><input type="text" data-order-field="place" value="' + esc(orderValue('place')) + '" placeholder="город"></label>' +
       '</div>' +
       '<label class="order-field"><span class="lbl">Заголовок</span><input class="order-title-input" type="text" data-order-field="title" value="' + esc(orderValue('title')) + '" placeholder="О применении инвестиционного вычета"></label>' +
       '<label class="order-field"><span class="lbl">Преамбула</span><textarea class="order-textarea" data-order-field="preamble" rows="2">' + esc(orderValue('preamble')) + '</textarea></label>' +
-      '<div class="table-wrap"><table class="tbl tbl-order"><thead><tr><th class="num">№</th><th>Объект</th><th>Инвентарный номер</th><th>Шифр</th><th class="num">Стоимость для расчёта ИВ, руб.</th><th class="num">Ставка</th><th class="num">Сумма ИВ, руб.</th><th>Период включения в затраты</th></tr></thead><tbody>' +
+      '<div class="order-table-caption">Перечень объектов, по которым применяется инвестиционный вычет:</div>' +
+      '<div class="table-wrap"><table class="tbl tbl-order"><thead><tr><th class="num">№</th><th>Наименование объекта</th><th>Инвентарный номер</th><th>Шифр</th><th class="num">Стоимость для расчёта ИВ, руб.</th><th class="num">Ставка, %</th><th class="num">Сумма ИВ, руб.</th><th>Период включения ИВ в затраты</th></tr></thead><tbody>' +
       rows + '</tbody><tfoot><tr><td colspan="6">Итого по применимым объектам (' + ok.length + '):</td><td class="num">' + fmtMoney(total) + '</td><td></td></tr></tfoot></table></div>' +
       '<label class="order-field"><span class="lbl">Распоряжения (каждый пункт с новой строки)</span><textarea class="order-textarea order-orders" data-order-field="orders" rows="5">' + esc(orderValue('orders')) + '</textarea></label>' +
       '<div class="order-sign">' +
-        '<div class="order-sign-col"><div class="order-sign-line"><input type="text" data-order-field="signerRole" value="' + esc(orderValue('signerRole')) + '" placeholder="должность" aria-label="Должность подписанта"><span class="sign-line"></span><input type="text" data-order-field="signerName" value="' + esc(orderValue('signerName')) + '" placeholder="расшифровка подписи" aria-label="Расшифровка подписи"></div><div class="order-sign-note">подпись / расшифровка подписи руководителя</div></div>' +
-        '<div class="order-sign-col"><label class="order-field"><span class="lbl">Исполнитель</span><input type="text" data-order-field="executor" value="' + esc(orderValue('executor')) + '" placeholder="фамилия, инициалы, телефон"></label></div>' +
+        '<div class="order-sign-col"><div class="order-sign-line">' +
+          '<label class="order-inline"><span class="lbl">Должность</span><input type="text" data-order-field="signerRole" value="' + esc(orderValue('signerRole')) + '" placeholder="должность" aria-label="Должность подписанта"></label>' +
+          '<span class="sign-line"></span>' +
+          '<label class="order-inline"><span class="lbl">Расшифровка подписи</span><input type="text" data-order-field="signerName" value="' + esc(orderValue('signerName')) + '" placeholder="расшифровка подписи" aria-label="Расшифровка подписи"></label>' +
+        '</div><div class="order-sign-note">подпись / расшифровка подписи руководителя</div></div>' +
       '</div>' +
+      '<div class="order-executor"><label class="order-field"><span class="lbl">Исполнитель</span><input type="text" data-order-field="executor" value="' + esc(orderValue('executor')) + '" placeholder="фамилия, инициалы, телефон"></label></div>' +
+      '<div class="order-foot"><span>Черновик приказа. Проверяется и подписывается самостоятельно.</span><span>Сборщик: инвестиционный вычет, правила ' + activeYear() + ' г.</span></div>' +
     '</div>';
 }
 
@@ -2120,6 +2422,37 @@ const addInvBtn = document.getElementById('add-inv');
 const btnPrint = document.getElementById('btn-print');
 const btnPrintRegister = document.getElementById('btn-print-register');
 const btnPrintOrder = document.getElementById('btn-print-order');
+const btnCopyRegister = document.getElementById('btn-copy-register');
+const btnCsvRegister = document.getElementById('btn-csv-register');
+const btnXlsxRegister = document.getElementById('btn-xlsx-register');
+const btnWordOrder = document.getElementById('btn-word-order');
+const addShotBtn = document.getElementById('add-shot');
+const shotPanelEl = document.getElementById('shot-panel');
+const shotDropEl = document.getElementById('shot-drop');
+const shotPreviewWrapEl = document.getElementById('shot-preview-wrap');
+const shotPreviewEl = document.getElementById('shot-preview');
+const shotFileEl = document.getElementById('shot-file');
+const shotChooseEl = document.getElementById('shot-choose');
+const shotZoomEl = document.getElementById('shot-zoom');
+const shotZoomValEl = document.getElementById('shot-zoom-val');
+const shotStatusEl = document.getElementById('shot-status');
+const shotTextEl = document.getElementById('shot-text');
+const shotParseEl = document.getElementById('shot-parse');
+const shotClearFormEl = document.getElementById('shot-clear-form');
+const shotAddEl = document.getElementById('shot-add');
+const shotCloseEl = document.getElementById('shot-close');
+const shotTypeEl = document.getElementById('shot-type');
+const shotNameEl = document.getElementById('shot-name');
+const shotInvNoEl = document.getElementById('shot-invNo');
+const shotCodeEl = document.getElementById('shot-code');
+const shotSignEl = document.getElementById('shot-sign');
+const shotEntrepreneurialEl = document.getElementById('shot-entrepreneurial');
+const shotInitialCostEl = document.getElementById('shot-initialCost');
+const shotAcceptDateEl = document.getElementById('shot-acceptDate');
+const shotAmortMonthEl = document.getElementById('shot-amortMonth');
+const shotInvestCostEl = document.getElementById('shot-investCost');
+const shotCalcCostEl = document.getElementById('shot-calcCost');
+const shotIncreaseDateEl = document.getElementById('shot-increaseDate');
 const btnSave = document.getElementById('btn-save');
 const btnLoad = document.getElementById('btn-load');
 const btnClear = document.getElementById('btn-clear');
@@ -2369,10 +2702,302 @@ function onRegisterClick(e) {
   shiftRegisterYear(+btn.dataset.regYearNav || 0);
 }
 
+/* ==== 8.1. Экспорт регистра: CSV, TSV (буфер обмена), XLSX ==== */
+function r2n(n) { n = +n; return isFinite(n) ? Math.round(n * 100) / 100 : 0; }
+function pln(n) {
+  if (n == null || !isFinite(n)) return '';
+  const r = r2n(n);
+  return String(Math.abs(r) < 1e-9 ? 0 : r).replace('.', ',');
+}
+function csvNum(n) {
+  if (n == null || !isFinite(n)) return '';
+  const r = r2n(n);
+  return (Math.abs(r) < 1e-9 ? 0 : r).toFixed(2).replace('.', ',');
+}
+function csvCell(cell) {
+  if (cell == null || cell === '') return '';
+  if (typeof cell === 'number') return isFinite(cell) ? csvNum(cell) : '';
+  const s = String(cell);
+  return /[";\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+function csvLine(cells) { return cells.map(csvCell).join(';'); }
+function tsvCell(cell) {
+  if (cell == null || cell === '') return '';
+  if (typeof cell === 'number') return isFinite(cell) ? pln(cell) : '';
+  return String(cell).replace(/[\t\r\n]+/g, ' ');
+}
+function registerExportHeader() {
+  return ['№', 'Объект', 'Наименование', 'Инвентарный номер', 'Шифр', 'Сумма ИВ, руб.'].concat(MONTH_SHORT)
+    .concat(['I кв.', 'I–II кв.', 'I–III кв.', 'Год', 'Остаток (всего), руб.']);
+}
+function registerExportRows(list, yearArg) {
+  const y = yearArg == null ? registerYear() : String(yearArg);
+  const rt = registerTotals(list, y);
+  const rows = rt.rows.map(function (row, idx) {
+    const r = row.r, t = row.t, o = r.obj, all = row.all;
+    const arr = objMonths(o, y);
+    const cells = [String(idx + 1), r.shortLabel, trimStr(o.name), trimStr(o.invNo), trimStr(o.code), r2n(r.sum)];
+    for (let i = 0; i < 12; i++) {
+      const v = t.vals[i];
+      if (v.empty) cells.push('');
+      else if (v.invalid) cells.push(String(arr[i] == null ? '' : arr[i]));
+      else cells.push(r2n(v.value));
+    }
+    cells.push(r2n(t.q[0]), r2n(t.q[1]), r2n(t.q[2]), r2n(t.year), r2n(r.sum - all.year));
+    return cells;
+  });
+  return { rt: rt, year: y, rows: rows };
+}
+function registerExportTotalRow(rt) {
+  const row = ['', 'Итого по применимым объектам (' + rt.ok.length + ')', '', '', '', r2n(rt.totalIV)];
+  for (let i = 0; i < 12; i++) row.push(r2n(rt.m[i]));
+  row.push(r2n(rt.q[0]), r2n(rt.q[1]), r2n(rt.q[2]), r2n(rt.year), r2n(rt.remainder));
+  return row;
+}
+function buildRegisterCsv(list, yearArg, asOfIdx) {
+  const ex = registerExportRows(list, yearArg);
+  const y = ex.year;
+  const lines = [];
+  lines.push(csvLine(['Регистр включения инвестиционного вычета в затраты на ' + y + ' год']));
+  lines.push(csvLine(['Организация:', trimStr(state.orgName) || 'не вписано']));
+  lines.push(csvLine(['Правила:', activeYear() === 2027 ? '2027 г.' : '2026 г.']));
+  lines.push(csvLine(['Статус:', 'черновик · проверяется и подписывается самостоятельно']));
+  lines.push('');
+  lines.push(csvLine(registerExportHeader()));
+  ex.rows.forEach(function (row) { lines.push(csvLine(row)); });
+  lines.push(csvLine(registerExportTotalRow(ex.rt)));
+  lines.push('');
+  lines.push(csvLine(['Примечания:']));
+  lines.push(csvLine(['Пустая клетка — «не вписано» (не ноль).']));
+  lines.push(csvLine(['Остаток считается нарастающим итогом по всем годам: сумма ИВ минус всё включённое в регистре.']));
+  const q = asOfIdx == null ? currentControlQuarterIdx() : Math.round(+asOfIdx);
+  const lim = limitInfos(list, q);
+  if (lim.length) {
+    const lt = limitTotals(lim);
+    lines.push('');
+    lines.push(csvLine(['Проверка лимита по периодам включения; контрольный квартал:', quarterLabel(q)]));
+    lines.push(csvLine(['Сумма ИВ по применимым объектам, руб.', csvNum(lt.sum)]));
+    lines.push(csvLine(['Включено в затраты всего (все годы), руб.', csvNum(lt.included)]));
+    lines.push(csvLine(['Осталось включить, руб.', csvNum(lt.remaining)]));
+    lines.push(csvLine(['Превышение / вне периода, руб.', csvNum(lt.excess + lt.after)]));
+    lines.push(csvLine(['№', 'Объект', 'Сумма ИВ, руб.', 'Включено всего, руб.', 'Осталось, руб.', 'Период включения', 'Последний квартал включения', 'Состояние', 'Пояснение']));
+    lim.forEach(function (row, i) {
+      const inf = row.info, r = row.r;
+      lines.push(csvLine([String(i + 1), r.shortLabel + (trimStr(r.obj.name) ? ' — ' + trimStr(r.obj.name) : ''), csvNum(inf.sum), csvNum(inf.included),
+        inf.excess > 0 ? csvNum(-inf.excess) : csvNum(inf.remaining), r.period ? r.period.text : 'не рассчитан', inf.lastQuarterText || '—', inf.label, inf.message]));
+    });
+    lines.push(csvLine(['Предупреждение выводится за квартал до последнего квартала периода включения и в последнем квартале, если остаток не включён.']));
+  }
+  return lines.join('\r\n') + '\r\n';
+}
+/* Таблица для буфера обмена (TSV): шапка, строки объектов, итог — без заголовков и примечаний,
+   чтобы вставка в Excel и Word сразу давала таблицу. */
+function registerTsv(list, yearArg) {
+  const ex = registerExportRows(list, yearArg);
+  const lines = [registerExportHeader().map(tsvCell).join('\t')];
+  ex.rows.forEach(function (row) { lines.push(row.map(tsvCell).join('\t')); });
+  lines.push(registerExportTotalRow(ex.rt).map(tsvCell).join('\t'));
+  return lines.join('\r\n');
+}
+
+/* ==== 8.2. ZIP без сжатия (stored) — основа .xlsx и .docx ==== */
+var CRC_TABLE = null;
+function crc32Bytes(bytes) {
+  if (!CRC_TABLE) {
+    CRC_TABLE = new Uint32Array(256);
+    for (let n = 0; n < 256; n++) {
+      let c = n;
+      for (let k = 0; k < 8; k++) c = (c & 1) ? (0xEDB88320 ^ (c >>> 1)) : (c >>> 1);
+      CRC_TABLE[n] = c >>> 0;
+    }
+  }
+  let crc = 0xFFFFFFFF;
+  for (let i = 0; i < bytes.length; i++) crc = CRC_TABLE[(crc ^ bytes[i]) & 0xFF] ^ (crc >>> 8);
+  return (crc ^ 0xFFFFFFFF) >>> 0;
+}
+function utf8Bytes(str) {
+  if (typeof TextEncoder !== 'undefined') return new TextEncoder().encode(String(str));
+  const s = unescape(encodeURIComponent(String(str)));
+  const out = new Uint8Array(s.length);
+  for (let i = 0; i < s.length; i++) out[i] = s.charCodeAt(i);
+  return out;
+}
+function xmlEsc(s) {
+  return String(s == null ? '' : s)
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '')
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&apos;');
+}
+function zipStore(files) {
+  const now = new Date();
+  const dosTime = ((now.getHours() & 31) << 11) | ((now.getMinutes() & 63) << 5) | ((now.getSeconds() >> 1) & 31);
+  const dosDate = (((Math.max(1980, now.getFullYear()) - 1980) & 127) << 9) | (((now.getMonth() + 1) & 15) << 5) | (now.getDate() & 31);
+  const items = files.map(function (f) {
+    const name = utf8Bytes(f.name);
+    const data = typeof f.data === 'string' ? utf8Bytes(f.data) : (f.data instanceof Uint8Array ? f.data : new Uint8Array(f.data));
+    return { name: name, data: data, crc: crc32Bytes(data), offset: 0 };
+  });
+  let localSize = 0, cdSize = 0;
+  items.forEach(function (it) { it.offset = localSize; localSize += 30 + it.name.length + it.data.length; cdSize += 46 + it.name.length; });
+  const out = new Uint8Array(localSize + cdSize + 22);
+  const dv = new DataView(out.buffer);
+  let p = 0;
+  items.forEach(function (it) {
+    dv.setUint32(p, 0x04034b50, true); p += 4;
+    dv.setUint16(p, 20, true); p += 2;
+    dv.setUint16(p, 0x0800, true); p += 2;
+    dv.setUint16(p, 0, true); p += 2;
+    dv.setUint16(p, dosTime, true); p += 2;
+    dv.setUint16(p, dosDate, true); p += 2;
+    dv.setUint32(p, it.crc, true); p += 4;
+    dv.setUint32(p, it.data.length, true); p += 4;
+    dv.setUint32(p, it.data.length, true); p += 4;
+    dv.setUint16(p, it.name.length, true); p += 2;
+    dv.setUint16(p, 0, true); p += 2;
+    out.set(it.name, p); p += it.name.length;
+    out.set(it.data, p); p += it.data.length;
+  });
+  const cdStart = p;
+  items.forEach(function (it) {
+    dv.setUint32(p, 0x02014b50, true); p += 4;
+    dv.setUint16(p, 20, true); p += 2;
+    dv.setUint16(p, 20, true); p += 2;
+    dv.setUint16(p, 0x0800, true); p += 2;
+    dv.setUint16(p, 0, true); p += 2;
+    dv.setUint16(p, dosTime, true); p += 2;
+    dv.setUint16(p, dosDate, true); p += 2;
+    dv.setUint32(p, it.crc, true); p += 4;
+    dv.setUint32(p, it.data.length, true); p += 4;
+    dv.setUint32(p, it.data.length, true); p += 4;
+    dv.setUint16(p, it.name.length, true); p += 2;
+    dv.setUint16(p, 0, true); p += 2;
+    dv.setUint16(p, 0, true); p += 2;
+    dv.setUint16(p, 0, true); p += 2;
+    dv.setUint16(p, 0, true); p += 2;
+    dv.setUint32(p, 0, true); p += 4;
+    dv.setUint32(p, it.offset, true); p += 4;
+    out.set(it.name, p); p += it.name.length;
+  });
+  const cdEnd = p;
+  dv.setUint32(p, 0x06054b50, true); p += 4;
+  dv.setUint16(p, 0, true); p += 2;
+  dv.setUint16(p, 0, true); p += 2;
+  dv.setUint16(p, items.length, true); p += 2;
+  dv.setUint16(p, items.length, true); p += 2;
+  dv.setUint32(p, cdEnd - cdStart, true); p += 4;
+  dv.setUint32(p, cdStart, true); p += 4;
+  dv.setUint16(p, 0, true); p += 2;
+  return out;
+}
+function colLetter(n) {
+  let s = '';
+  n = Math.round(+n);
+  while (n > 0) { const m = (n - 1) % 26; s = String.fromCharCode(65 + m) + s; n = Math.floor((n - 1) / 26); }
+  return s;
+}
+
+/* ==== 8.3. XLSX: книга Excel из двух листов (регистр за год и проверка лимитов) ==== */
+var XLSX_STYLES_XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+  '<styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
+  '<numFmts count="1"><numFmt numFmtId="164" formatCode="#,##0.00"/></numFmts>' +
+  '<fonts count="4"><font><sz val="11"/><name val="Calibri"/><family val="2"/></font><font><b/><sz val="11"/><name val="Calibri"/><family val="2"/></font><font><b/><sz val="14"/><name val="Calibri"/><family val="2"/></font><font><i/><sz val="10"/><name val="Calibri"/><family val="2"/></font></fonts>' +
+  '<fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills>' +
+  '<borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders>' +
+  '<cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs>' +
+  '<cellXfs count="6"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/><xf numFmtId="164" fontId="0" fillId="0" borderId="0" xfId="0" applyNumberFormat="1"/><xf numFmtId="164" fontId="1" fillId="0" borderId="0" xfId="0" applyNumberFormat="1" applyFont="1"/><xf numFmtId="0" fontId="2" fillId="0" borderId="0" xfId="0" applyFont="1"/><xf numFmtId="0" fontId="3" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs>' +
+  '<cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>';
+function xlsxSheetXml(sheet) {
+  let out = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+    '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">' +
+    '<sheetViews><sheetView workbookViewId="0"/></sheetViews><sheetFormatPr defaultRowHeight="15"/><cols>' +
+    sheet.cols.map(function (w, i) { return '<col min="' + (i + 1) + '" max="' + (i + 1) + '" width="' + w + '" customWidth="1"/>'; }).join('') +
+    '</cols><sheetData>';
+  sheet.rows.forEach(function (row, ri) {
+    const rn = ri + 1;
+    const kind = row.kind || 'data';
+    out += '<row r="' + rn + '">';
+    (row.cells || []).forEach(function (cell, ci) {
+      if (cell == null || cell === '') return;
+      const ref = colLetter(ci + 1) + rn;
+      if (typeof cell === 'number' && isFinite(cell)) {
+        let s = 0;
+        if (kind === 'head' || kind === 'total') s = 3; else if (kind === 'title') s = 4; else if (kind === 'data' || kind === 'plain') s = 2;
+        const v = r2n(cell);
+        out += '<c r="' + ref + '"' + (s ? ' s="' + s + '"' : '') + '><v>' + (Math.abs(v) < 1e-9 ? 0 : v) + '</v></c>';
+      } else {
+        let s = 0;
+        if (kind === 'head' || kind === 'total') s = 1; else if (kind === 'title') s = 4; else if (kind === 'note') s = 5;
+        out += '<c r="' + ref + '" t="inlineStr"' + (s ? ' s="' + s + '"' : '') + '><is><t xml:space="preserve">' + xmlEsc(String(cell)) + '</t></is></c>';
+      }
+    });
+    out += '</row>';
+  });
+  out += '</sheetData></worksheet>';
+  return out;
+}
+function buildRegisterSheets(list, yearArg, asOfIdx) {
+  const ex = registerExportRows(list, yearArg);
+  const y = ex.year, rt = ex.rt;
+  const rows1 = [];
+  rows1.push({ kind: 'title', cells: ['Регистр включения инвестиционного вычета в затраты на ' + y + ' год'] });
+  rows1.push({ kind: 'plain', cells: ['Организация: ' + (trimStr(state.orgName) || 'не вписано')] });
+  rows1.push({ kind: 'plain', cells: ['Статус: черновик · проверяется и подписывается самостоятельно; правила ' + (activeYear() === 2027 ? '2027' : '2026') + ' г.'] });
+  rows1.push({ kind: 'plain', cells: ['Пустая клетка — «не вписано» (не ноль). Остаток считается нарастающим итогом по всем годам: сумма ИВ минус всё включённое в регистре.'] });
+  rows1.push({ kind: 'head', cells: registerExportHeader() });
+  ex.rows.forEach(function (row) { rows1.push({ kind: 'data', cells: row }); });
+  rows1.push({ kind: 'total', cells: registerExportTotalRow(rt) });
+  rows1.push({ kind: 'note', cells: ['Предупреждение о лимите выводится за квартал до последнего квартала периода включения и в последнем квартале, если остаток не включён.'] });
+  const sheet1 = { name: ('Регистр ' + y).slice(0, 31), cols: [5, 28, 34, 16, 9, 14, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 9, 11, 11, 11, 11, 15], rows: rows1 };
+  const q = asOfIdx == null ? currentControlQuarterIdx() : Math.round(+asOfIdx);
+  const lim = limitInfos(list, q), lt = limitTotals(lim);
+  const rows2 = [];
+  rows2.push({ kind: 'title', cells: ['Проверка лимита ИВ по периодам включения'] });
+  rows2.push({ kind: 'plain', cells: ['Контрольный квартал: ' + quarterLabel(q)] });
+  rows2.push({ kind: 'plain', cells: ['Сумма ИВ по применимым объектам, руб.', r2n(lt.sum)] });
+  rows2.push({ kind: 'plain', cells: ['Включено в затраты всего (все годы), руб.', r2n(lt.included)] });
+  rows2.push({ kind: 'plain', cells: ['Осталось включить, руб.', r2n(lt.remaining)] });
+  rows2.push({ kind: 'plain', cells: ['Превышение / вне периода, руб.', r2n(lt.excess + lt.after)] });
+  rows2.push({ kind: 'head', cells: ['№', 'Объект', 'Сумма ИВ, руб.', 'Включено всего, руб.', 'Осталось, руб.', 'Период включения', 'Последний квартал включения', 'Состояние на ' + quarterLabel(q), 'Пояснение'] });
+  lim.forEach(function (row, i) {
+    const inf = row.info, r = row.r;
+    rows2.push({ kind: 'data', cells: [String(i + 1), r.shortLabel + (trimStr(r.obj.name) ? ' — ' + trimStr(r.obj.name) : ''), r2n(inf.sum), r2n(inf.included),
+      inf.excess > 0 ? r2n(-inf.excess) : r2n(inf.remaining), r.period ? r.period.text : 'не рассчитан', inf.lastQuarterText || '—', inf.label, inf.message] });
+  });
+  rows2.push({ kind: 'total', cells: ['', 'Итого (' + lim.length + ')', r2n(lt.sum), r2n(lt.included), lt.excess > 0 ? r2n(-lt.excess) : r2n(lt.remaining), '', '', ''] });
+  rows2.push({ kind: 'note', cells: ['Остаток считается по всем годам. Предупреждение выводится за квартал до последнего квартала периода включения и в последнем квартале, если остаток не включён.'] });
+  const sheet2 = { name: 'Лимиты и периоды', cols: [5, 42, 14, 16, 14, 26, 22, 26, 64], rows: rows2 };
+  return [sheet1, sheet2];
+}
+function buildRegisterXlsx(list, yearArg, asOfIdx) {
+  const sheets = buildRegisterSheets(list, yearArg, asOfIdx);
+  const files = [];
+  files.push({ name: '[Content_Types].xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+    '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
+    '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/>' +
+    '<Default Extension="xml" ContentType="application/xml"/>' +
+    '<Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/>' +
+    '<Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>' +
+    sheets.map(function (s, i) { return '<Override PartName="/xl/worksheets/sheet' + (i + 1) + '.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>'; }).join('') +
+    '</Types>' });
+  files.push({ name: '_rels/.rels', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+    '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+    '<Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>' });
+  files.push({ name: 'xl/workbook.xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+    '<workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets>' +
+    sheets.map(function (s, i) { return '<sheet name="' + xmlEsc(s.name) + '" sheetId="' + (i + 1) + '" r:id="rId' + (i + 1) + '"/>'; }).join('') +
+    '</sheets></workbook>' });
+  files.push({ name: 'xl/_rels/workbook.xml.rels', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+    '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">' +
+    sheets.map(function (s, i) { return '<Relationship Id="rId' + (i + 1) + '" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet' + (i + 1) + '.xml"/>'; }).join('') +
+    '<Relationship Id="rId' + (sheets.length + 1) + '" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>' });
+  files.push({ name: 'xl/styles.xml', data: XLSX_STYLES_XML });
+  sheets.forEach(function (s, i) { files.push({ name: 'xl/worksheets/sheet' + (i + 1) + '.xml', data: xlsxSheetXml(s) }); });
+  return zipStore(files);
+}
+
 function collectDraft() {
   return {
     app: 'invest-vychet-2026',
-    version: 3,
+    version: 4,
     savedAt: new Date().toISOString(),
     state: {
       orgName: state.orgName,
@@ -2382,9 +3007,177 @@ function collectDraft() {
       rulesYear: state.rulesYear,
       rules2027: state.rules2027,
       registerYear: registerYear(),
+      controlQuarter: state.controlQuarter || '',
       order: state.order
     }
   };
+}
+/* ==== 8.4. Word (.docx): приказ о применении ИВ по типовому бланку ==== */
+var DOCX_TEXT_WIDTH = 9355;
+function orderDateText(v) {
+  const d = parseISODate(v);
+  return d ? fmtDate(d) : '«___» ____________ 20__ г.';
+}
+function docxRun(text, opt) {
+  opt = opt || {};
+  let rPr = '';
+  if (opt.b) rPr += '<w:b/><w:bCs/>';
+  if (opt.i) rPr += '<w:i/><w:iCs/>';
+  if (opt.caps) rPr += '<w:caps/>';
+  if (opt.spacing) rPr += '<w:spacing w:val="' + opt.spacing + '"/>';
+  if (opt.sz) rPr += '<w:sz w:val="' + opt.sz + '"/><w:szCs w:val="' + opt.sz + '"/>';
+  if (opt.u) rPr += '<w:u w:val="single"/>';
+  return '<w:r>' + (rPr ? '<w:rPr>' + rPr + '</w:rPr>' : '') + '<w:t xml:space="preserve">' + xmlEsc(text) + '</w:t></w:r>';
+}
+function docxTab() { return '<w:r><w:tab/></w:r>'; }
+function docxPara(runs, opt) {
+  opt = opt || {};
+  let pPr = '';
+  if (opt.keepNext) pPr += '<w:keepNext/>';
+  if (opt.tabs && opt.tabs.length) pPr += '<w:tabs>' + opt.tabs.map(function (t) { return '<w:tab w:val="' + t.val + '" w:pos="' + t.pos + '"/>'; }).join('') + '</w:tabs>';
+  if (opt.spacingBefore != null || opt.spacingAfter != null) {
+    pPr += '<w:spacing' + (opt.spacingBefore != null ? ' w:before="' + opt.spacingBefore + '"' : '') + (opt.spacingAfter != null ? ' w:after="' + opt.spacingAfter + '"' : '') + '/>';
+  }
+  if (opt.ind != null) pPr += '<w:ind w:firstLine="' + opt.ind + '"/>';
+  if (opt.align) pPr += '<w:jc w:val="' + opt.align + '"/>';
+  const inner = Array.isArray(runs) ? runs.join('') : runs;
+  return '<w:p>' + (pPr ? '<w:pPr>' + pPr + '</w:pPr>' : '') + inner + '</w:p>';
+}
+function docxTable(colWidths, rows) {
+  let out = '<w:tbl><w:tblPr><w:tblW w:w="' + colWidths.reduce(function (a, b) { return a + b; }, 0) + '" w:type="dxa"/>' +
+    '<w:tblBorders><w:top w:val="single" w:sz="4" w:space="0" w:color="000000"/><w:left w:val="single" w:sz="4" w:space="0" w:color="000000"/><w:bottom w:val="single" w:sz="4" w:space="0" w:color="000000"/><w:right w:val="single" w:sz="4" w:space="0" w:color="000000"/><w:insideH w:val="single" w:sz="4" w:space="0" w:color="000000"/><w:insideV w:val="single" w:sz="4" w:space="0" w:color="000000"/></w:tblBorders>' +
+    '<w:tblLayout w:type="fixed"/>' +
+    '<w:tblCellMar><w:top w:w="40" w:type="dxa"/><w:left w:w="70" w:type="dxa"/><w:bottom w:w="40" w:type="dxa"/><w:right w:w="70" w:type="dxa"/></w:tblCellMar>' +
+    '</w:tblPr><w:tblGrid>' + colWidths.map(function (w) { return '<w:gridCol w:w="' + w + '"/>'; }).join('') + '</w:tblGrid>';
+  rows.forEach(function (row) {
+    out += '<w:tr><w:trPr><w:cantSplit/>' + (row.head ? '<w:tblHeader/>' : '') + '</w:trPr>';
+    (row.cells || []).forEach(function (c) {
+      let tcPr = '<w:tcW w:w="' + c.w + '" w:type="dxa"/>';
+      if (c.span && c.span > 1) tcPr += '<w:gridSpan w:val="' + c.span + '"/>';
+      if (c.fill) tcPr += '<w:shd w:val="clear" w:color="auto" w:fill="' + c.fill + '"/>';
+      tcPr += '<w:vAlign w:val="center"/>';
+      const sz = c.sz || 18;
+      const parts = String(c.text == null ? '' : c.text).split('\n');
+      let body = '';
+      for (let i = 0; i < parts.length; i++) body += docxPara(docxRun(parts[i], { b: c.b, sz: sz }), { align: c.align || 'left', spacingBefore: 0, spacingAfter: 0 });
+      out += '<w:tc><w:tcPr>' + tcPr + '</w:tcPr>' + body + '</w:tc>';
+    });
+    out += '</w:tr>';
+  });
+  return out + '</w:tbl>';
+}
+function buildOrderDocx(list) {
+  const ok = list.filter(function (r) { return r.status === 'ok'; });
+  const total = ok.reduce(function (s, r) { return s + (r.sum || 0); }, 0);
+  const org = trimStr(orderValue('orgName'));
+  const place = trimStr(orderValue('place'));
+  const docNo = trimStr(orderValue('docNo'));
+  const dateText = orderDateText(orderValue('docDate'));
+  const title = trimStr(orderValue('title')) || 'О применении инвестиционного вычета';
+  const preamble = trimStr(orderValue('preamble'));
+  const orders = String(orderValue('orders') || '').split(/\r?\n/).map(trimStr).filter(Boolean);
+  const role = trimStr(orderValue('signerRole')) || 'Директор';
+  const signer = trimStr(orderValue('signerName'));
+  const executor = trimStr(orderValue('executor'));
+  let body = '';
+  body += docxPara(docxRun(org || '________________________________', { b: true, sz: 24 }), { align: 'center', spacingAfter: 60 });
+  body += docxPara(docxRun('ПРИКАЗ', { b: true, sz: 36, spacing: 40 }), { align: 'center', spacingBefore: 160, spacingAfter: 120 });
+  body += docxPara(docxRun(dateText + ' № ' + (docNo || '____'), { sz: 24 }) + docxTab() + docxRun(place, { sz: 24 }), { align: 'left', tabs: [{ val: 'right', pos: DOCX_TEXT_WIDTH }], spacingAfter: 160 });
+  body += docxPara(docxRun(title, { b: true, sz: 28 }), { align: 'center', spacingBefore: 60, spacingAfter: 160, keepNext: true });
+  let pre = preamble, hasPrik = false;
+  const pm = /ПРИКАЗЫВАЮ\s*:?\s*$/i.exec(pre);
+  if (pm) { pre = trimStr(pre.slice(0, pm.index)); hasPrik = true; }
+  if (pre) body += docxPara(docxRun(pre, { sz: 24 }), { align: 'both', ind: 709, spacingAfter: 60 });
+  if (hasPrik) body += docxPara(docxRun('ПРИКАЗЫВАЮ:', { b: true, sz: 24 }), { align: 'left', spacingBefore: 60, spacingAfter: 60 });
+  body += docxPara(docxRun('Перечень объектов, по которым применяется инвестиционный вычет:', { sz: 24 }), { align: 'left', spacingBefore: 40, spacingAfter: 60, keepNext: true });
+  const widths = [430, 1900, 1000, 760, 1130, 700, 1100, 2335];
+  const head = ['№', 'Наименование объекта', 'Инвентарный номер', 'Шифр', 'Стоимость для расчёта ИВ, руб.', 'Ставка, %', 'Сумма ИВ, руб.', 'Период включения ИВ в затраты'];
+  const trows = [{ head: true, cells: head.map(function (h, i) { return { w: widths[i], text: h, b: true, sz: 16, align: 'center' }; }) }];
+  ok.forEach(function (r, i) {
+    const o = r.obj;
+    trows.push({ cells: [
+      { w: widths[0], text: String(i + 1), align: 'center', sz: 18 },
+      { w: widths[1], text: r.shortLabel + '\n' + (trimStr(o.name) || 'наименование не вписано'), align: 'left', sz: 18 },
+      { w: widths[2], text: trimStr(o.invNo) || '—', align: 'center', sz: 18 },
+      { w: widths[3], text: trimStr(o.code) || '—', align: 'center', sz: 18 },
+      { w: widths[4], text: r.costBase != null ? fmt(r.costBase) : '—', align: 'right', sz: 18 },
+      { w: widths[5], text: r.appliedRate != null ? fmtRate(r.appliedRate) + ' %' : '—', align: 'center', sz: 18 },
+      { w: widths[6], text: fmt(r.sum), align: 'right', b: true, sz: 18 },
+      { w: widths[7], text: r.period ? r.period.text : 'не рассчитан', align: 'center', sz: 18 }
+    ] });
+  });
+  const totalW = widths[0] + widths[1] + widths[2] + widths[3] + widths[4] + widths[5];
+  trows.push({ cells: [
+    { w: totalW, span: 6, text: 'Итого по применимым объектам (' + ok.length + '):', b: true, align: 'right', fill: 'F2F2F2', sz: 18 },
+    { w: widths[6], text: fmt(total), b: true, align: 'right', fill: 'F2F2F2', sz: 18 },
+    { w: widths[7], text: '', fill: 'F2F2F2', sz: 18 }
+  ] });
+  body += docxTable(widths, trows);
+  body += docxPara(docxRun('', { sz: 12 }), { spacingBefore: 0, spacingAfter: 60 });
+  orders.forEach(function (line) { body += docxPara(docxRun(line, { sz: 24 }), { align: 'both', ind: 709, spacingAfter: 40 }); });
+  const sigRuns = docxRun(role, { sz: 24 }) + docxTab() + docxRun('                        ', { sz: 24, u: true }) + docxTab() + docxRun(signer, { sz: 24 });
+  body += docxPara(sigRuns, { align: 'left', tabs: [{ val: 'left', pos: 3600 }, { val: 'left', pos: 6200 }], spacingBefore: 360, spacingAfter: 60 });
+  body += docxPara(docxRun('Исполнитель: ' + (executor || '____________________'), { sz: 20 }), { align: 'left', spacingBefore: 240, spacingAfter: 0 });
+  const docXml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+    '<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>' + body +
+    '<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="850" w:bottom="1134" w:left="1701" w:header="708" w:footer="708" w:gutter="0"/></w:sectPr></w:body></w:document>';
+  const stylesXml = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+    '<w:styles xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman" w:eastAsia="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/><w:lang w:val="ru-RU" w:eastAsia="ru-RU" w:bidi="ar-SA"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="0" w:line="276" w:lineRule="auto"/></w:pPr></w:pPrDefault></w:docDefaults>' +
+    '<w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/><w:qFormat/><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman" w:cs="Times New Roman"/><w:sz w:val="24"/><w:szCs w:val="24"/></w:rPr></w:style></w:styles>';
+  return zipStore([
+    { name: '[Content_Types].xml', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types">' +
+      '<Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>' +
+      '<Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/>' +
+      '<Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/></Types>' },
+    { name: '_rels/.rels', data: '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>' +
+      '<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="word/document.xml"/></Relationships>' },
+    { name: 'word/document.xml', data: docXml },
+    { name: 'word/styles.xml', data: stylesXml }
+  ]);
+}
+function triggerDownload(filename, blob) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  a.style.display = 'none';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(function () { URL.revokeObjectURL(url); }, 2000);
+}
+function csvBlobOf(text) { return new Blob(['\uFEFF' + text], { type: 'text/csv;charset=utf-8' }); }
+function setExportStatus(id, text) {
+  const el = document.getElementById(id);
+  if (el) el.textContent = text || '';
+  setSaveStatus(text || '');
+}
+function fallbackCopyText(text, onDone) {
+  let ok = false;
+  try {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    ta.style.top = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { ta.setSelectionRange(0, text.length); } catch (eSel) {}
+    ok = !!(document.execCommand && document.execCommand('copy'));
+    document.body.removeChild(ta);
+  } catch (e) { ok = false; }
+  if (onDone) onDone(ok);
+}
+function copyTextToClipboard(text, onDone) {
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { if (onDone) onDone(true); }, function () { fallbackCopyText(text, onDone); });
+      return;
+    }
+  } catch (e) {}
+  fallbackCopyText(text, onDone);
 }
 function pickOption(v, options, def) {
   const s = String(v == null ? '' : v);
@@ -2451,6 +3244,7 @@ function applyDraft(data) {
      Правила 2027 г. фиксированы, поэтому прежние изменённые значения не применяются. */
   state.rulesYear = draftRulesYear;
   state.registerYear = normRegYear(st.registerYear, draftRulesYear);
+  state.controlQuarter = /^\d{4,6}$/.test(String(st.controlQuarter == null ? '' : st.controlQuarter)) ? String(st.controlQuarter) : '';
   state.rules2027 = makeRules2027Raw();
   state.order = defaultOrder();
   if (st.order && typeof st.order === 'object') {
@@ -2458,12 +3252,352 @@ function applyDraft(data) {
       if (typeof st.order[k] === 'string') state.order[k] = st.order[k];
     });
   }
+  /* Старые черновики: преамбула по умолчанию была о восстановлении ИВ (подп. 3.28 п. 3 ст. 174 НК).
+     Заменяем её на преамбулу о применении ИВ (подп. 2.2 п. 2 ст. 170 НК); свой текст пользователя сохраняется. */
+  if (trimStr(state.order.preamble) === '' || trimStr(state.order.preamble) === LEGACY_ORDER_PREAMBLE_328) state.order.preamble = ORDER_PREAMBLE;
   collapsedCards.clear();
   orgNameEl.value = state.orgName;
   orgTypeEl.value = state.orgType;
   orgRegimesEl.value = state.orgRegimes;
   renderRules2027();
   renderObjects();
+}
+
+/* ==== 8.5. Заполнение по скриншоту: разбор текста, форма быстрого ввода ==== */
+function shotMonthNumber(s) {
+  const t = String(s == null ? '' : s).toLowerCase().replace(/ё/g, 'е');
+  const stems = [['январ', 1], ['феврал', 2], ['март', 3], ['апрел', 4], ['май', 5], ['мая', 5], ['июн', 6], ['июл', 7], ['август', 8], ['сентябр', 9], ['октябр', 10], ['ноябр', 11], ['декабр', 12]];
+  for (let i = 0; i < stems.length; i++) if (t.indexOf(stems[i][0]) >= 0) return stems[i][1];
+  return 0;
+}
+function parseShotDate(raw) {
+  const s = trimStr(raw);
+  if (!s) return '';
+  let m = /^(\d{1,2})[.\/-](\d{1,2})[.\/-](\d{4})/.exec(s);
+  let iso = '';
+  if (m) iso = m[3] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[1]).slice(-2);
+  else if ((m = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(s))) iso = m[1] + '-' + ('0' + m[2]).slice(-2) + '-' + ('0' + m[3]).slice(-2);
+  else {
+    const dm = /^(\d{1,2})\s+([А-Яа-яЁёA-Za-z]+)\s+(\d{4})/.exec(s);
+    if (dm) { const mo = shotMonthNumber(dm[2]); if (mo) iso = dm[3] + '-' + ('0' + mo).slice(-2) + '-' + ('0' + dm[1]).slice(-2); }
+  }
+  return iso && parseISODate(iso) ? iso : '';
+}
+function parseShotMonth(raw) {
+  const s = trimStr(raw);
+  if (!s) return '';
+  let m = /^(\d{1,2})[.\/-](\d{4})/.exec(s);
+  if (m) { const mo = +m[1]; return mo >= 1 && mo <= 12 ? m[2] + '-' + ('0' + mo).slice(-2) : ''; }
+  if ((m = /^(\d{4})[.\/-](\d{1,2})/.exec(s))) { const mo = +m[2]; return mo >= 1 && mo <= 12 ? m[1] + '-' + ('0' + mo).slice(-2) : ''; }
+  const y = /(\d{4})/.exec(s);
+  const mo = shotMonthNumber(s);
+  return y && mo ? y[1] + '-' + ('0' + mo).slice(-2) : '';
+}
+function parseShotNumber(raw) {
+  let s = trimStr(raw).replace(/\u00A0/g, ' ');
+  if (!s) return null;
+  s = s.replace(/(бел\.?\s*руб\.?|руб\.?|рублей|рубля|рубль|byn|р\.)\s*$/i, '').trim();
+  const n = parseNum(s);
+  return isFinite(n) ? n : null;
+}
+function parseShotSign(raw) {
+  const s = trimStr(raw).toLowerCase().replace(/ё/g, 'е');
+  if (!s) return '';
+  if (/^\s*3(\D|$)/.test(s) || s.indexOf('арендн') >= 0) return '3';
+  if (/^\s*2(\D|$)/.test(s) || s.indexOf('электромоб') >= 0 || s.indexOf('92') >= 0) return '2';
+  if (/^\s*1(\D|$)/.test(s) || s.indexOf('448') >= 0) return '1';
+  if (/^\s*0(\D|$)/.test(s) || s.indexOf('нет') >= 0 || s.indexOf('общий порядок') >= 0) return '0';
+  return '';
+}
+function parseShotYesNo(raw) {
+  const s = trimStr(raw).toLowerCase().replace(/ё/g, 'е');
+  if (!s) return '';
+  if (/^(да|yes|true|1)(\D|$)/.test(s) || s.indexOf('используется') >= 0 && s.indexOf('не используется') < 0) return 'yes';
+  if (/^(нет|no|false|0)(\D|$)/.test(s) || s.indexOf('не используется') >= 0) return 'no';
+  return '';
+}
+function shotParseKey(rawKey) {
+  const k = String(rawKey == null ? '' : rawKey).toLowerCase().replace(/ё/g, 'е').replace(/[«»"'().,]/g, ' ').replace(/\s+/g, ' ').trim();
+  if (!k) return '';
+  if (/^(тип|вид|вид объекта|объект основного средства|вложения в реконструкцию)/.test(k)) return 'type';
+  if (/наименован|название|^объект$/.test(k)) return 'name';
+  if (/инвентар/.test(k)) return 'invNo';
+  if (/^шифр|код группы|^код$/.test(k)) return 'code';
+  if (/стоимость вложений|вложения в реконструкц/.test(k)) return 'investCost';
+  if (/стоимость для расч|расчетная стоимость|стоимость для исчисл/.test(k)) return 'calcCost';
+  if (/дата увелич|увеличения первоначальной/.test(k)) return 'increaseDate';
+  if (/первоначальн|балансов|^стоимость$|стоимость объекта|стоимость ос/.test(k)) return 'initialCost';
+  if (/дата принятия|принят.*учет|дата оприходован|дата постановки/.test(k)) return 'acceptDate';
+  if (/месяц начала|начало начислен|амортизац/.test(k)) return 'amortMonth';
+  if (/признак/.test(k)) return 'sign';
+  if (/предпринимател/.test(k)) return 'entrepreneurial';
+  return '';
+}
+/* Разбор текста со скриншота: строки вида «Наименование: …», «Шифр: 41003»,
+   «Первоначальная стоимость: 12 500,00», «Дата принятия к учёту: 15.01.2026» и т. п.
+   Возвращает только распознанные поля в нормализованном виде; ничего не выдумывает. */
+function parseShotText(text) {
+  const out = {};
+  const raw = String(text == null ? '' : text).replace(/\r\n?/g, '\n');
+  const setOnce = function (key, val) { if (val !== '' && val != null && out[key] === undefined) out[key] = val; };
+  const handle = function (key, rawValIn) {
+    const rawVal = trimStr(rawValIn).replace(/^[«"]+|[»"]+$/g, '').trim();
+    if (!rawVal) return;
+    if (key === 'type') {
+      const v = rawVal.toLowerCase();
+      if (v.indexOf('вложен') >= 0 || v.indexOf('реконструкц') >= 0) setOnce('type', 'inv');
+      else if (v.indexOf('основн') >= 0) setOnce('type', 'os');
+      return;
+    }
+    if (key === 'name') { setOnce('name', rawVal); return; }
+    if (key === 'invNo') { setOnce('invNo', rawVal.replace(/^№\s*/, '')); return; }
+    if (key === 'code') {
+      const cm = /\d{5}/.exec(rawVal.replace(/\s+/g, '')) || /\d+/.exec(rawVal);
+      setOnce('code', cm ? cm[0] : rawVal);
+      return;
+    }
+    if (key === 'initialCost' || key === 'investCost' || key === 'calcCost') {
+      const n = parseShotNumber(rawVal);
+      if (n != null) setOnce(key, String(r2n(n)));
+      return;
+    }
+    if (key === 'acceptDate' || key === 'increaseDate') { const d = parseShotDate(rawVal); if (d) setOnce(key, d); return; }
+    if (key === 'amortMonth') { const mo = parseShotMonth(rawVal); if (mo) setOnce(key, mo); return; }
+    if (key === 'sign') { const sg = parseShotSign(rawVal); if (sg !== '') setOnce('sign', sg); return; }
+    if (key === 'entrepreneurial') { const yn = parseShotYesNo(rawVal); if (yn !== '') setOnce('entrepreneurial', yn); return; }
+  };
+  /* Строки вида «Наименование: Цех», «Шифр — 41003», несколько пар через «;»,
+     а также строки таблицы «показатель<TAB>значение» (в том числе несколько пар через табуляцию). */
+  raw.split('\n').forEach(function (line) {
+    const cells = line.split('\t').map(trimStr).filter(function (x) { return x !== ''; });
+    let pendingKey = '';
+    cells.forEach(function (cell) {
+      const subs = cell.indexOf(';') >= 0 ? cell.split(';').map(trimStr).filter(Boolean) : [cell];
+      subs.forEach(function (part) {
+        let m = /^([^:]{1,90}?)\s*:\s*(.+)$/.exec(part);
+        if (!m) m = /^([^—–]{1,90}?)\s+[—–]\s+(.+)$/.exec(part);
+        if (m) {
+          const mk = shotParseKey(m[1]);
+          if (mk) { pendingKey = ''; handle(mk, m[2]); return; }
+        }
+        if (pendingKey) { handle(pendingKey, part); pendingKey = ''; return; }
+        const k = shotParseKey(part);
+        if (k && !/\d/.test(part)) { pendingKey = k; return; }
+      });
+    });
+  });
+  return out;
+}
+function isImageFile(file) {
+  if (!file) return false;
+  return /^image\//i.test(file.type || '') || /\.(png|jpe?g|webp|bmp|gif|svg)$/i.test(file.name || '');
+}
+const SHOT_STATUS_DEFAULT = 'Скриншот ещё не вставлен.';
+let shotImageName = '';
+function setShotStatus(text) { if (shotStatusEl) shotStatusEl.textContent = text || ''; }
+function openShotPanel() {
+  if (!shotPanelEl) return;
+  shotPanelEl.hidden = false;
+  try { shotPanelEl.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
+}
+function fillShotSignOptions() {
+  if (!shotSignEl) return;
+  const prev = shotSignEl.value;
+  shotSignEl.innerHTML = '<option value="">— не выбрано —</option>' +
+    signOptions().map(function (o) { return '<option value="' + esc(o[0]) + '">' + esc(o[1]) + '</option>'; }).join('');
+  shotSignEl.value = prev || '';
+  if (shotSignEl.value !== (prev || '')) shotSignEl.value = '';
+  if (shotTypeEl && !shotTypeEl.value) shotTypeEl.value = 'os';
+}
+function updateShotTypeFields() {
+  const type = shotTypeEl && shotTypeEl.value === 'inv' ? 'inv' : 'os';
+  Array.prototype.forEach.call(document.querySelectorAll('[data-shot-for]'), function (el) {
+    const show = el.getAttribute('data-shot-for') === type;
+    el.hidden = !show;
+    const ctrl = el.querySelector('input, select, textarea');
+    if (ctrl) ctrl.disabled = !show;
+  });
+}
+function applyShotZoom(pct) {
+  pct = +pct || 100;
+  const w = shotPreviewEl && shotPreviewEl.naturalWidth ? shotPreviewEl.naturalWidth : 0;
+  if (shotPreviewEl) shotPreviewEl.style.width = w ? Math.max(40, Math.round(w * pct / 100)) + 'px' : pct + '%';
+}
+function setShotImageDataUrl(dataUrl, name) {
+  if (!shotPreviewEl) return;
+  shotImageName = name || 'скриншот';
+  shotPreviewEl.onload = function () {
+    const w = shotPreviewEl.naturalWidth || 0, h = shotPreviewEl.naturalHeight || 0;
+    const pct = shotZoomEl ? +shotZoomEl.value || 100 : 100;
+    if (shotZoomValEl) shotZoomValEl.textContent = pct + ' %';
+    applyShotZoom(pct);
+    if (w || h) setShotStatus('Изображение «' + shotImageName + '» вставлено (' + w + '×' + h + ' пикс.). Оно обрабатывается только в памяти браузера, никуда не отправляется. Сверьте значения с изображением, перенесите их в форму ниже — или вставьте текст в поле «Текст» и нажмите «Разобрать текст в форму».');
+  };
+  shotPreviewEl.src = dataUrl;
+  if (shotPreviewWrapEl) shotPreviewWrapEl.hidden = false;
+  setShotStatus('Изображение «' + shotImageName + '» вставлено. Оно обрабатывается только в памяти браузера, никуда не отправляется. Заполните форму ниже по изображению или вставьте текст в поле «Текст».');
+}
+function loadShotImageFile(file) {
+  if (!isImageFile(file)) { setShotStatus('Файл «' + (file && file.name ? file.name : '') + '» не является изображением.'); return; }
+  const reader = new FileReader();
+  reader.onload = function () { setShotImageDataUrl(String(reader.result || ''), file.name); };
+  reader.onerror = function () { setShotStatus('Не удалось прочитать изображение.'); };
+  reader.readAsDataURL(file);
+}
+function clearShotFormFields() {
+  [shotNameEl, shotInvNoEl, shotCodeEl, shotInitialCostEl, shotAcceptDateEl, shotAmortMonthEl, shotInvestCostEl, shotCalcCostEl, shotIncreaseDateEl].forEach(function (el) { if (el) el.value = ''; });
+  if (shotSignEl) shotSignEl.value = '';
+  if (shotEntrepreneurialEl) shotEntrepreneurialEl.value = '';
+  if (shotTypeEl) shotTypeEl.value = 'os';
+  updateShotTypeFields();
+}
+function clearShotPanel(keepStatus) {
+  clearShotFormFields();
+  if (shotTextEl) shotTextEl.value = '';
+  if (shotPreviewEl) { shotPreviewEl.onload = null; shotPreviewEl.removeAttribute('src'); shotPreviewEl.style.width = ''; }
+  if (shotPreviewWrapEl) shotPreviewWrapEl.hidden = true;
+  if (shotZoomEl) shotZoomEl.value = '100';
+  if (shotZoomValEl) shotZoomValEl.textContent = '100 %';
+  shotImageName = '';
+  if (!keepStatus) setShotStatus(SHOT_STATUS_DEFAULT);
+}
+function readShotForm() {
+  const type = shotTypeEl && shotTypeEl.value === 'inv' ? 'inv' : 'os';
+  const v = function (el) { return el ? trimStr(el.value) : ''; };
+  const data = {
+    type: type, name: v(shotNameEl), invNo: v(shotInvNoEl), code: v(shotCodeEl),
+    sign: shotSignEl ? shotSignEl.value : '', entrepreneurial: shotEntrepreneurialEl ? shotEntrepreneurialEl.value : ''
+  };
+  if (type === 'inv') {
+    data.investCost = v(shotInvestCostEl); data.calcCost = v(shotCalcCostEl); data.increaseDate = v(shotIncreaseDateEl);
+  } else {
+    data.initialCost = v(shotInitialCostEl); data.acceptDate = v(shotAcceptDateEl); data.amortMonth = v(shotAmortMonthEl);
+  }
+  return data;
+}
+/* Создаёт объект по данным формы/текста со скриншота: прежние объекты сворачиваются, новый — раскрыт.
+   Пустые поля остаются пустыми; синтетические значения не подставляются. */
+function createObjectFromShot(data) {
+  data = data || {};
+  const type = data.type === 'inv' ? 'inv' : 'os';
+  state.objects.forEach(function (x) { collapsedCards.add(x.id); });
+  const o = newObject(type);
+  collapsedCards.delete(o.id);
+  o.name = trimStr(data.name);
+  o.invNo = trimStr(data.invNo);
+  o.code = trimStr(data.code);
+  o.sign = pickOption(data.sign, OPT.sign, '');
+  o.entrepreneurial = pickOption(data.entrepreneurial, OPT.entrepreneurial, '');
+  if (type === 'inv') {
+    o.investCost = data.investCost == null ? '' : trimStr(data.investCost);
+    o.calcCost = data.calcCost == null ? '' : trimStr(data.calcCost);
+    o.increaseDate = trimStr(data.increaseDate);
+  } else {
+    o.initialCost = data.initialCost == null ? '' : trimStr(data.initialCost);
+    o.acceptDate = trimStr(data.acceptDate);
+    o.amortMonth = trimStr(data.amortMonth);
+  }
+  state.objects.push(o);
+  syncAutoRate(o);
+  markDirty();
+  renderObjects();
+  const card = cards.get(o.id);
+  if (card) {
+    try { card.scrollIntoView({ behavior: 'smooth', block: 'center' }); } catch (e) {}
+    if (!o.name) { const inp = card.querySelector('[data-field="name"]'); if (inp) inp.focus({ preventScroll: true }); }
+  }
+  return o;
+}
+/* Переносит разобранные поля в форму быстрого ввода. Возвращает число перенесённых полей. */
+function applyParsedToShotForm(p) {
+  p = p || {};
+  let count = 0;
+  const put = function (el, val) { if (el && val != null && String(val) !== '') { el.value = String(val); count++; } };
+  const hasInv = p.investCost != null || p.calcCost != null || p.increaseDate != null;
+  const hasOs = p.initialCost != null || p.acceptDate != null || p.amortMonth != null;
+  let type = p.type === 'inv' ? 'inv' : (p.type === 'os' ? 'os' : (hasInv && !hasOs ? 'inv' : 'os'));
+  if (shotTypeEl && shotTypeEl.value !== type) { shotTypeEl.value = type; if (p.type) count++; }
+  updateShotTypeFields();
+  put(shotNameEl, p.name);
+  put(shotInvNoEl, p.invNo);
+  put(shotCodeEl, p.code);
+  put(shotSignEl, p.sign);
+  put(shotEntrepreneurialEl, p.entrepreneurial);
+  if (type === 'inv') { put(shotInvestCostEl, p.investCost); put(shotCalcCostEl, p.calcCost); put(shotIncreaseDateEl, p.increaseDate); }
+  else { put(shotInitialCostEl, p.initialCost); put(shotAcceptDateEl, p.acceptDate); put(shotAmortMonthEl, p.amortMonth); }
+  return count;
+}
+function shotFormHasData(data) {
+  return ['name', 'invNo', 'code', 'sign', 'entrepreneurial', 'initialCost', 'acceptDate', 'amortMonth', 'investCost', 'calcCost', 'increaseDate']
+    .some(function (k) { return data[k] != null && String(data[k]) !== ''; });
+}
+function bindShotEvents() {
+  if (addShotBtn) addShotBtn.addEventListener('click', function () {
+    if (shotPanelEl && !shotPanelEl.hidden) shotPanelEl.hidden = true; else openShotPanel();
+  });
+  if (shotCloseEl) shotCloseEl.addEventListener('click', function () { clearShotPanel(); if (shotPanelEl) shotPanelEl.hidden = true; });
+  if (shotChooseEl && shotFileEl) shotChooseEl.addEventListener('click', function () { shotFileEl.click(); });
+  if (shotFileEl) shotFileEl.addEventListener('change', function () {
+    const f = shotFileEl.files && shotFileEl.files[0];
+    if (f) { openShotPanel(); loadShotImageFile(f); }
+    shotFileEl.value = '';
+  });
+  if (shotZoomEl) shotZoomEl.addEventListener('input', function () {
+    const pct = +shotZoomEl.value || 100;
+    if (shotZoomValEl) shotZoomValEl.textContent = pct + ' %';
+    applyShotZoom(pct);
+  });
+  if (shotTypeEl) shotTypeEl.addEventListener('change', updateShotTypeFields);
+  if (shotParseEl) shotParseEl.addEventListener('click', function () {
+    const p = parseShotText(shotTextEl ? shotTextEl.value : '');
+    const n = applyParsedToShotForm(p);
+    if (!n) setShotStatus('В тексте не найдены строки вида «Наименование: …», «Шифр: …», «Первоначальная стоимость: …». Проверьте формат или заполните форму вручную.');
+    else setShotStatus('Из текста перенесено полей: ' + n + '. Проверьте значения в форме и нажмите «Добавить объект по этим данным».');
+  });
+  if (shotClearFormEl) shotClearFormEl.addEventListener('click', function () {
+    clearShotFormFields();
+    if (shotTextEl) shotTextEl.value = '';
+    setShotStatus(shotPreviewEl && shotPreviewEl.getAttribute('src') ? 'Форма и текст очищены; изображение осталось — можно заполнить данные заново.' : SHOT_STATUS_DEFAULT);
+  });
+  if (shotAddEl) shotAddEl.addEventListener('click', function () {
+    const data = readShotForm();
+    if (!shotFormHasData(data)) { setShotStatus('Форма пуста: впишите хотя бы одно поле или вставьте текст и нажмите «Разобрать текст в форму».'); return; }
+    const o = createObjectFromShot(data);
+    const idx = state.objects.indexOf(o);
+    setSaveStatus('Объект по скриншоту добавлен' + (idx >= 0 ? ' (№ ' + objectNoAt(idx) + ')' : '') + '. Проверьте данные и при необходимости дополните карточку.');
+    clearShotPanel(true);
+    if (shotPanelEl) shotPanelEl.hidden = true;
+  });
+  if (shotDropEl) {
+    ['dragenter', 'dragover'].forEach(function (evt) {
+      shotDropEl.addEventListener(evt, function (e) {
+        if (!e.dataTransfer) return;
+        e.preventDefault(); e.stopPropagation();
+        try { e.dataTransfer.dropEffect = 'copy'; } catch (err) {}
+        shotDropEl.classList.add('over');
+      });
+    });
+    shotDropEl.addEventListener('dragleave', function (e) { e.stopPropagation(); shotDropEl.classList.remove('over'); });
+    shotDropEl.addEventListener('drop', function (e) {
+      e.preventDefault(); e.stopPropagation();
+      shotDropEl.classList.remove('over');
+      document.body.classList.remove('drag-over');
+      const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+      if (f) loadShotImageFile(f);
+      else setShotStatus('В перетащенных данных нет изображения.');
+    });
+  }
+  /* Вставка изображения из буфера (Ctrl+V) в любом месте страницы открывает панель скриншота. */
+  document.addEventListener('paste', function (e) {
+    if (!e.clipboardData || !e.clipboardData.items) return;
+    for (let i = 0; i < e.clipboardData.items.length; i++) {
+      const it = e.clipboardData.items[i];
+      if (it.kind === 'file' && /^image\//i.test(it.type || '')) {
+        const f = it.getAsFile && it.getAsFile();
+        if (f) { e.preventDefault(); openShotPanel(); loadShotImageFile(f); return; }
+      }
+    }
+  });
 }
 
 function bindEvents() {
@@ -2477,6 +3611,15 @@ function bindEvents() {
   objectsListEl.addEventListener('click', onObjectsClick);
   resRegisterEl.addEventListener('input', onRegisterInput);
   resRegisterEl.addEventListener('click', onRegisterClick);
+  resRegisterEl.addEventListener('change', function (e) {
+    const t = e.target;
+    if (!t || t.id !== 'reg-control-quarter') return;
+    const v = String(t.value || '');
+    state.controlQuarter = /^\d{4,6}$/.test(v) ? v : '';
+    markDirty();
+    refreshAll();
+    setSaveStatus('Контрольный квартал для проверки лимита: ' + quarterLabel(currentControlQuarterIdx()) + '.');
+  });
   if (resOrderEl) {
     resOrderEl.addEventListener('input', onOrderField);
     resOrderEl.addEventListener('change', onOrderField);
@@ -2506,6 +3649,57 @@ function bindEvents() {
     if (printRegisterActive) { document.body.classList.remove('print-register'); printRegisterActive = false; }
     if (printOrderActive) { document.body.classList.remove('print-order'); printOrderActive = false; }
   });
+
+  /* Экспорт регистра: копирование таблицы (TSV), CSV, XLSX. */
+  if (btnCopyRegister) btnCopyRegister.addEventListener('click', function () {
+    try {
+      const list = computeAll();
+      if (!list.some(function (r) { return r.status === 'ok'; })) { setExportStatus('reg-export-status', 'Нет объектов со статусом «ИВ применяется» — регистр не сформирован, копировать нечего.'); return; }
+      const y = registerYear();
+      const tsv = registerTsv(list, y);
+      copyTextToClipboard(tsv, function (ok) {
+        setExportStatus('reg-export-status', ok
+          ? 'Таблица регистра за ' + y + ' год скопирована в буфер обмена (TSV). Вставьте её в Excel или Word.'
+          : 'Не удалось скопировать таблицу: браузер запретил доступ к буферу обмена. Скачайте CSV или XLSX.');
+      });
+    } catch (err) {
+      setExportStatus('reg-export-status', 'Не удалось скопировать таблицу: ' + err.message);
+    }
+  });
+  if (btnCsvRegister) btnCsvRegister.addEventListener('click', function () {
+    try {
+      const list = computeAll();
+      if (!list.some(function (r) { return r.status === 'ok'; })) { setExportStatus('reg-export-status', 'Нет объектов со статусом «ИВ применяется» — регистр не сформирован, экспортировать нечего.'); return; }
+      const y = registerYear();
+      triggerDownload('invest-vychet-2026-registr-' + y + '.csv', csvBlobOf(buildRegisterCsv(list, y)));
+      setExportStatus('reg-export-status', 'Файл invest-vychet-2026-registr-' + y + '.csv сохранён в папку загрузок браузера (разделитель «;», кодировка UTF-8 с BOM).');
+    } catch (err) {
+      setExportStatus('reg-export-status', 'Не удалось сохранить CSV: ' + err.message);
+    }
+  });
+  if (btnXlsxRegister) btnXlsxRegister.addEventListener('click', function () {
+    try {
+      const list = computeAll();
+      if (!list.some(function (r) { return r.status === 'ok'; })) { setExportStatus('reg-export-status', 'Нет объектов со статусом «ИВ применяется» — регистр не сформирован, экспортировать нечего.'); return; }
+      const y = registerYear();
+      triggerDownload('invest-vychet-2026-registr-' + y + '.xlsx', new Blob([buildRegisterXlsx(list, y)], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }));
+      setExportStatus('reg-export-status', 'Файл invest-vychet-2026-registr-' + y + '.xlsx сохранён в папку загрузок браузера: лист «Регистр ' + y + '» и лист «Лимиты и периоды».');
+    } catch (err) {
+      setExportStatus('reg-export-status', 'Не удалось сохранить XLSX: ' + err.message);
+    }
+  });
+  /* Приказ в Word (.docx). */
+  if (btnWordOrder) btnWordOrder.addEventListener('click', function () {
+    try {
+      const list = computeAll();
+      if (!list.some(function (r) { return r.status === 'ok'; })) { setExportStatus('order-export-status', 'Нет объектов со статусом «ИВ применяется» — приказ в Word не сформирован.'); return; }
+      triggerDownload('invest-vychet-2026-prikaz.docx', new Blob([buildOrderDocx(list)], { type: 'application/vnd.openxmlformats-officedocument.wordprocessingml.document' }));
+      setExportStatus('order-export-status', 'Файл invest-vychet-2026-prikaz.docx сохранён в папку загрузок браузера (Word, редактируемый документ).');
+    } catch (err) {
+      setExportStatus('order-export-status', 'Не удалось сохранить приказ в Word: ' + err.message);
+    }
+  });
+  bindShotEvents();
   btnSave.addEventListener('click', function () {
     try {
       const blob = new Blob([JSON.stringify(collectDraft(), null, 2)], { type: 'application/json;charset=utf-8' });
@@ -2552,12 +3746,16 @@ function bindEvents() {
     if (!e.dataTransfer || !e.dataTransfer.files || !e.dataTransfer.files.length) return;
     e.preventDefault();
     document.body.classList.remove('drag-over');
-    readDraftFile(e.dataTransfer.files[0], 'перетаскивание файла');
+    const f = e.dataTransfer.files[0];
+    /* Изображение — в панель «Заполнить по скриншоту», файл черновика (.json) — как раньше. */
+    if (isImageFile(f)) { openShotPanel(); loadShotImageFile(f); return; }
+    readDraftFile(f, 'перетаскивание файла');
   });
   btnClear.addEventListener('click', function () {
     if (!confirm('Очистить все введённые данные? Сохранённый на компьютере файл черновика это не удалит.')) return;
-    state = { orgName: '', orgType: '', orgRegimes: '', objects: [], rulesYear: '2026', rules2027: makeRules2027Raw(), registerYear: '2026', order: defaultOrder() };
+    state = { orgName: '', orgType: '', orgRegimes: '', objects: [], rulesYear: '2026', rules2027: makeRules2027Raw(), registerYear: '2026', controlQuarter: '', order: defaultOrder() };
     collapsedCards.clear();
+    clearShotPanel();
     clearLocalDraft();
     orgNameEl.value = '';
     orgTypeEl.value = '';
@@ -2673,6 +3871,8 @@ function initDatalist() {
 
 function init() {
   initDatalist();
+  fillShotSignOptions();
+  updateShotTypeFields();
   bindEvents();
   let loaded = false;
   const fromLoc = draftFromLocation();
